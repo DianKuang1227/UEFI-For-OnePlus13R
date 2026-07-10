@@ -1,0 +1,1572 @@
+Archive member included to satisfy reference by file (symbol)
+
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/IntrinsicLib/IntrinsicLib/OUTPUT/BaseIntrinsicLib.lib(MemoryIntrinsics.obj)
+                              /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (memset)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+                              /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (__stack_chk_fail)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/PeimEntryPoint/PeimEntryPoint/OUTPUT/PeimEntryPoint.lib(PeimEntryPoint.obj)
+                              (_ModuleEntryPoint)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/CompilerIntrinsicsLib/CompilerIntrinsicsLib/OUTPUT/CompilerIntrinsicsLib.lib(memcpy.obj)
+                              /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (memcpy)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestDebugAssertLib/UnitTestDebugAssertLib/OUTPUT/UnitTestDebugAssertLib.lib(UnitTestDebugAssertLib.obj)
+                              PeimEntryPoint.obj (symbol from plugin) (UnitTestDebugAssert)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/CryptoBinPkg/Driver/e6ed744a-8db0-42b8-a507-8909782ed201/OUTPUT/CryptoPei.lib(AutoGen.obj)
+                              PeimEntryPoint.obj (symbol from plugin) (ProcessLibraryConstructorList)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/CryptoBinPkg/Driver/e6ed744a-8db0-42b8-a507-8909782ed201/OUTPUT/CryptoPei.lib(CryptoPei.obj)
+                              AutoGen.obj (symbol from plugin) (CryptoPeiEntry)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/CryptoBinPkg/Driver/e6ed744a-8db0-42b8-a507-8909782ed201/OUTPUT/CryptoPei.lib(Crypto.obj)
+                              CryptoPei.obj (symbol from plugin) (mEdkiiCrypto)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(CompareMemWrapper.obj)
+                              MemoryIntrinsics.obj (symbol from plugin) (CompareMem)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(MemLibGeneric.obj)
+                              CompareMemWrapper.obj (symbol from plugin) (InternalMemCompareMem)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(SetMem.obj)
+                              MemLibGeneric.obj (symbol from plugin) (InternalMemSetMem)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(LongJump.obj)
+                              UnitTestDebugAssertLib.obj (symbol from plugin) (LongJump)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SetJump.obj)
+                              LongJump.obj (symbol from plugin) (InternalAssertJumpBuffer)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(LShiftU64.obj)
+                              SetMem.obj (symbol from plugin) (LShiftU64)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SafeString.obj)
+                              UnitTestDebugAssertLib.obj (symbol from plugin) (AsciiStrCpyS)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(String.obj)
+                              SafeString.obj (symbol from plugin) (InternalIsDecimalDigitCharacter)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(Math64.obj)
+                              LShiftU64.obj (symbol from plugin) (InternalMathLShiftU64)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SetJumpLongJump.obj)
+                              LongJump.obj (symbol from plugin) (InternalLongJump)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwapBytes32.obj)
+                              SafeString.obj (symbol from plugin) (SwapBytes32)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwapBytes16.obj)
+                              SafeString.obj (symbol from plugin) (SwapBytes16)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(RShiftU64.obj)
+                              SafeString.obj (symbol from plugin) (RShiftU64)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(MultU64x32.obj)
+                              SafeString.obj (symbol from plugin) (MultU64x32)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(DivU64x32.obj)
+                              SafeString.obj (symbol from plugin) (DivU64x32)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/PeiDxeDebugLibReportStatusCode/PeiDxeDebugLibReportStatusCode/OUTPUT/PeiDxeDebugLibReportStatusCode.lib(DebugLib.obj)
+                              AutoGen.obj (symbol from plugin) (DebugPrint)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/PeiServicesLib/PeiServicesLib/OUTPUT/PeiServicesLib.lib(PeiServicesLib.obj)
+                              CryptoPei.obj (symbol from plugin) (PeiServicesInstallPpi)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/OpensslLib/OpensslLib/OUTPUT/OpensslLib.lib(OpensslLibConstructor.obj)
+                              AutoGen.obj (symbol from plugin) (OpensslLibConstructor)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/OpensslLib/OpensslLib/OUTPUT/OpensslLib.lib(cryptlib.obj)
+                              OpensslLibConstructor.obj (symbol from plugin) (OPENSSL_cpuid_setup)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/BaseCryptLib/PeiCryptLib/OUTPUT/PeiCryptLib.lib(CryptSha1.obj)
+                              Crypto.obj (symbol from plugin) (Sha1GetContextSize)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/BaseCryptLib/PeiCryptLib/OUTPUT/PeiCryptLib.lib(CryptSha256.obj)
+                              Crypto.obj (symbol from plugin) (Sha256GetContextSize)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/BaseCryptLib/PeiCryptLib/OUTPUT/PeiCryptLib.lib(CryptSha512.obj)
+                              Crypto.obj (symbol from plugin) (Sha384GetContextSize)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/BaseCryptLib/PeiCryptLib/OUTPUT/PeiCryptLib.lib(CryptPkcs5Pbkdf2Null.obj)
+                              Crypto.obj (symbol from plugin) (Pkcs5HashPassword)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/BaseCryptLib/PeiCryptLib/OUTPUT/PeiCryptLib.lib(CrtWrapper.obj)
+                              cryptlib.obj (symbol from plugin) (abort)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/BaseCryptLib/PeiCryptLib/OUTPUT/PeiCryptLib.lib(BaseMemAllocation.obj)
+                              CrtWrapper.obj (symbol from plugin) (malloc)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestLib/UnitTestLib/OUTPUT/UnitTestLib.lib(Assert.obj)
+                              UnitTestDebugAssertLib.obj (symbol from plugin) (UnitTestAssertTrue)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestLib/UnitTestLib/OUTPUT/UnitTestLib.lib(Log.obj)
+                              UnitTestDebugAssertLib.obj (symbol from plugin) (UnitTestLog)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestLib/UnitTestLib/OUTPUT/UnitTestLib.lib(RunTests.obj)
+                              Assert.obj (symbol from plugin) (gUnitTestJumpBuffer)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestLib/UnitTestLib/OUTPUT/UnitTestLib.lib(UnitTestLib.obj)
+                              RunTests.obj (symbol from plugin) (SaveFrameworkState)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseDebugPrintErrorLevelLib/BaseDebugPrintErrorLevelLib/OUTPUT/BaseDebugPrintErrorLevelLib.lib(BaseDebugPrintErrorLevelLib.obj)
+                              DebugLib.obj (symbol from plugin) (GetDebugPrintErrorLevel)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/PeiReportStatusCodeLib/PeiReportStatusCodeLib/OUTPUT/PeiReportStatusCodeLib.lib(ReportStatusCodeLib.obj)
+                              DebugLib.obj (symbol from plugin) (ReportProgressCodeEnabled)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/PeiServicesTablePointerLib/PeiServicesTablePointerLib/OUTPUT/PeiServicesTablePointerLib.lib(PeiServicesTablePointer.obj)
+                              PeiServicesLib.obj (symbol from plugin) (GetPeiServicesTablePointer)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/PeiMemoryAllocationLib/PeiMemoryAllocationLib/OUTPUT/PeiMemoryAllocationLib.lib(MemoryAllocationLib.obj)
+                              PeiServicesLib.obj (symbol from plugin) (AllocatePool)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(ScanMem8Wrapper.obj)
+                              CrtWrapper.obj (symbol from plugin) (ScanMem8)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(ZeroMemWrapper.obj)
+                              SafeString.obj (symbol from plugin) (ZeroMem)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(SetMemWrapper.obj)
+                              DebugLib.obj (symbol from plugin) (SetMem)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(CopyMemWrapper.obj)
+                              SafeString.obj (symbol from plugin) (CopyMem)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(MemLibGuid.obj)
+                              SafeString.obj (symbol from plugin) (CopyGuid)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(CopyMem.obj)
+                              CopyMemWrapper.obj (symbol from plugin) (InternalMemCopyMem)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(ScanMem64Wrapper.obj)
+                              ScanMem8Wrapper.obj (symbol from plugin) (ScanMem64)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CheckSum.obj)
+                              UnitTestLib.obj (symbol from plugin) (CalculateCrc32)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuDeadLoop.obj)
+                              DebugLib.obj (symbol from plugin) (CpuDeadLoop)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(LinkedList.obj)
+                              UnitTestLib.obj (symbol from plugin) (InitializeListHead)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(Unaligned.obj)
+                              MemLibGuid.obj (symbol from plugin) (ReadUnaligned64)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwitchStack.obj)
+                              CpuDeadLoop.obj (symbol from plugin) (CpuPause)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuBreakpoint.obj)
+                              DebugLib.obj (symbol from plugin) (CpuBreakpoint)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BasePrintLib/BasePrintLib/OUTPUT/BasePrintLib.lib(PrintLib.obj)
+                              Assert.obj (symbol from plugin) (AsciiVSPrint)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BasePrintLib/BasePrintLib/OUTPUT/BasePrintLib.lib(PrintLibInternal.obj)
+                              PrintLib.obj (symbol from plugin) (BasePrintLibConvertValueToStringS)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/OpensslLib/OpensslLib/OUTPUT/OpensslLib.lib(sha1_one.obj)
+                              CryptSha1.obj (symbol from plugin) (SHA1)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/OpensslLib/OpensslLib/OUTPUT/OpensslLib.lib(sha1dgst.obj)
+                              CryptSha1.obj (symbol from plugin) (SHA1_Update)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/OpensslLib/OpensslLib/OUTPUT/OpensslLib.lib(sha256.obj)
+                              CryptSha256.obj (symbol from plugin) (SHA256_Init)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/OpensslLib/OpensslLib/OUTPUT/OpensslLib.lib(sha512.obj)
+                              CryptSha512.obj (symbol from plugin) (SHA384_Init)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/OpensslLib/OpensslLib/OUTPUT/OpensslLib.lib(mem_clr.obj)
+                              sha1_one.obj (symbol from plugin) (OPENSSL_cleanse)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestResultReportLib/UnitTestResultReportLibDebugLib/OUTPUT/UnitTestResultReportLibDebugLib.lib(UnitTestResultReportLib.obj)
+                              RunTests.obj (symbol from plugin) (OutputUnitTestFrameworkReport)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestResultReportLib/UnitTestResultReportLibDebugLib/OUTPUT/UnitTestResultReportLibDebugLib.lib(UnitTestResultReportLibDebugLib.obj)
+                              UnitTestResultReportLib.obj (symbol from plugin) (ReportPrint)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestPersistenceLibNull/UnitTestPersistenceLibNull/OUTPUT/UnitTestPersistenceLibNull.lib(UnitTestPersistenceLibNull.obj)
+                              UnitTestLib.obj (symbol from plugin) (DoesCacheExist)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/OemHookStatusCodeLibNull/OemHookStatusCodeLibNull/OUTPUT/OemHookStatusCodeLibNull.lib(OemHookStatusCodeLibNull.obj)
+                              ReportStatusCodeLib.obj (symbol from plugin) (OemHookStatusCodeInitialize)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+                              PeiServicesTablePointer.obj (symbol from plugin) (ArmReadTpidrurw)
+/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(DivU64x32Remainder.obj)
+                              PrintLibInternal.obj (symbol from plugin) (DivU64x32Remainder)
+
+Merging program properties
+
+Updated property 0xc0000000 (0x1) to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (0x1) and /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj) (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (0x1) and /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SetJumpLongJump.obj) (not found)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccupgoOE.ltrans0.ltrans.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccB7L09W.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cckm8iuR.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc6oKRub.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccLmW2WO.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccHEpc0c.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccS91ey5.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccfhqu4v.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cchAx4f7.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc7EVVgQ.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc8fliuq.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cct3YmxL.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cckdTTmz.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc747Lkw.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccCvaBEv.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccX8dYTA.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc6ctvUw.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc8Qo6qn.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccRZpVXn.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccAZmtiZ.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccmxr8fk.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cctOJGHV.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccKKMIxQ.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccQXU7Ns.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccjjVYbi.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccVx7cdO.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc9KKKu0.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc3o9gCu.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccY8TsG7.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccZhUhPB.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccfAT4Nb.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc0ObCXW.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccPULXeF.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc6KiO7R.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccDPma0x.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccgwLrdm.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccndIfYJ.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccwD853E.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccOXnBdC.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccqlDmSU.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc7ejUqE.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccIcQwUb.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cczrepf2.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cck6qJe9.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cch9nYcD.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccTzpCqv.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccwp954P.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccHIv4m7.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccmx69bT.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccfQAc1Y.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cc2Mgl7m.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccXkZnFq.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccGz7WM1.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccJoCc08.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccPPf6cO.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cchZnCCl.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccNGHNvy.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccRiYmQT.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccbaJDVi.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccS7KfuR.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/cckFSvws.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccy6xk4q.debug.temp.o (0x3)
+Removed property 0xc0000000 to merge /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a (not found) and /tmp/ccARz5Oh.debug.temp.o (0x3)
+
+Discarded input sections
+
+ .text          0x0000000000000000       0x10 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .data          0x0000000000000000        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .bss           0x0000000000000000        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .note.gnu.property
+                0x0000000000000000       0x20 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .text          0x0000000000000000        0x0 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.DebugAssertEnabled
+                0x0000000000000000        0x8 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.BasePrintLibFillBuffer
+                0x0000000000000000       0x34 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.memcpy   0x0000000000000000       0x24 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.InternalAssertJumpBuffer.str1.1
+                0x0000000000000000       0x48 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.InternalAssertJumpBuffer
+                0x0000000000000000       0x3c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.LongJump.constprop.0
+                0x0000000000000000       0x30 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.AllocateZeroPool.constprop.0.str1.1
+                0x0000000000000000       0x47 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.AllocateZeroPool.constprop.0
+                0x0000000000000000       0x8c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.BasePrintLibSPrintMarker.constprop.0.str1.1
+                0x0000000000000000      0x143 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.BasePrintLibSPrintMarker.constprop.0
+                0x0000000000000000      0xc3c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.BasePrintLibSPrintMarker.constprop.0
+                0x0000000000000000       0x5e /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.AsciiVSPrint.constprop.0
+                0x0000000000000000       0x4c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.AsciiSPrint.constprop.0.str1.1
+                0x0000000000000000        0x5 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.AsciiSPrint.constprop.0
+                0x0000000000000000       0x60 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.BasePrintLibSPrint.constprop.0
+                0x0000000000000000       0x5c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.AsciiStrnCatS.constprop.0
+                0x0000000000000000      0x1fc /tmp/ccupgoOE.ltrans0.ltrans.o
+ .bss.mDeadLoopComparator
+                0x0000000000000000        0x8 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.mHexStr
+                0x0000000000000000       0x10 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.mWarningString
+                0x0000000000000000       0xc8 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.mErrorString
+                0x0000000000000000      0x2df /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.__func__.12
+                0x0000000000000000        0xe /tmp/ccupgoOE.ltrans0.ltrans.o
+ .comment       0x0000000000000000       0x2c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .comment       0x0000000000000000       0x2c /tmp/ccB7L09W.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccB7L09W.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccB7L09W.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cckm8iuR.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cckm8iuR.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cckm8iuR.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc6oKRub.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc6oKRub.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc6oKRub.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccLmW2WO.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccLmW2WO.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccLmW2WO.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccHEpc0c.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccHEpc0c.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccHEpc0c.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccS91ey5.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccS91ey5.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccS91ey5.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccfhqu4v.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccfhqu4v.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccfhqu4v.debug.temp.o
+ .debug_info    0x0000000000000000      0x12e /tmp/cchAx4f7.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xb7 /tmp/cchAx4f7.debug.temp.o
+ .debug_line    0x0000000000000000       0x51 /tmp/cchAx4f7.debug.temp.o
+ .debug_str     0x0000000000000000      0x2b4 /tmp/cchAx4f7.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x173 /tmp/cchAx4f7.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cchAx4f7.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cchAx4f7.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cchAx4f7.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc7EVVgQ.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc7EVVgQ.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc7EVVgQ.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc8fliuq.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc8fliuq.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc8fliuq.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cct3YmxL.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cct3YmxL.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cct3YmxL.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cckdTTmz.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cckdTTmz.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cckdTTmz.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc747Lkw.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc747Lkw.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc747Lkw.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccCvaBEv.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccCvaBEv.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccCvaBEv.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccX8dYTA.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccX8dYTA.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccX8dYTA.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc6ctvUw.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc6ctvUw.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc6ctvUw.debug.temp.o
+ .debug_info    0x0000000000000000       0xbd /tmp/cc8Qo6qn.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x88 /tmp/cc8Qo6qn.debug.temp.o
+ .debug_line    0x0000000000000000       0x4c /tmp/cc8Qo6qn.debug.temp.o
+ .debug_str     0x0000000000000000      0x263 /tmp/cc8Qo6qn.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x13c /tmp/cc8Qo6qn.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc8Qo6qn.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc8Qo6qn.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc8Qo6qn.debug.temp.o
+ .debug_info    0x0000000000000000       0x8a /tmp/ccRZpVXn.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x57 /tmp/ccRZpVXn.debug.temp.o
+ .debug_line    0x0000000000000000       0x43 /tmp/ccRZpVXn.debug.temp.o
+ .debug_str     0x0000000000000000      0x239 /tmp/ccRZpVXn.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x106 /tmp/ccRZpVXn.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccRZpVXn.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccRZpVXn.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccRZpVXn.debug.temp.o
+ .debug_info    0x0000000000000000      0x101 /tmp/ccAZmtiZ.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xb2 /tmp/ccAZmtiZ.debug.temp.o
+ .debug_line    0x0000000000000000       0x51 /tmp/ccAZmtiZ.debug.temp.o
+ .debug_str     0x0000000000000000      0x290 /tmp/ccAZmtiZ.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x14c /tmp/ccAZmtiZ.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccAZmtiZ.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccAZmtiZ.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccAZmtiZ.debug.temp.o
+ .debug_info    0x0000000000000000       0xc1 /tmp/ccmxr8fk.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x88 /tmp/ccmxr8fk.debug.temp.o
+ .debug_line    0x0000000000000000       0x48 /tmp/ccmxr8fk.debug.temp.o
+ .debug_str     0x0000000000000000      0x26f /tmp/ccmxr8fk.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x117 /tmp/ccmxr8fk.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccmxr8fk.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccmxr8fk.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccmxr8fk.debug.temp.o
+ .debug_info    0x0000000000000000      0x10c /tmp/cctOJGHV.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xb2 /tmp/cctOJGHV.debug.temp.o
+ .debug_line    0x0000000000000000       0x51 /tmp/cctOJGHV.debug.temp.o
+ .debug_str     0x0000000000000000      0x29a /tmp/cctOJGHV.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x14c /tmp/cctOJGHV.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cctOJGHV.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cctOJGHV.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cctOJGHV.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccKKMIxQ.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccKKMIxQ.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccKKMIxQ.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccQXU7Ns.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccQXU7Ns.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccQXU7Ns.debug.temp.o
+ .debug_info    0x0000000000000000       0x9c /tmp/ccjjVYbi.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x6b /tmp/ccjjVYbi.debug.temp.o
+ .debug_line    0x0000000000000000       0x4c /tmp/ccjjVYbi.debug.temp.o
+ .debug_str     0x0000000000000000      0x242 /tmp/ccjjVYbi.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x145 /tmp/ccjjVYbi.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccjjVYbi.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccjjVYbi.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccjjVYbi.debug.temp.o
+ .debug_info    0x0000000000000000      0x1fd /tmp/ccVx7cdO.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x101 /tmp/ccVx7cdO.debug.temp.o
+ .debug_line    0x0000000000000000       0x55 /tmp/ccVx7cdO.debug.temp.o
+ .debug_str     0x0000000000000000      0x2e0 /tmp/ccVx7cdO.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x199 /tmp/ccVx7cdO.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccVx7cdO.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccVx7cdO.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccVx7cdO.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc9KKKu0.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc9KKKu0.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc9KKKu0.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc3o9gCu.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc3o9gCu.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc3o9gCu.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccY8TsG7.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccY8TsG7.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccY8TsG7.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccZhUhPB.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccZhUhPB.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccZhUhPB.debug.temp.o
+ .debug_info    0x0000000000000000      0x7bc /tmp/ccfAT4Nb.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x237 /tmp/ccfAT4Nb.debug.temp.o
+ .debug_line    0x0000000000000000       0x68 /tmp/ccfAT4Nb.debug.temp.o
+ .debug_str     0x0000000000000000      0x50e /tmp/ccfAT4Nb.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x1cb /tmp/ccfAT4Nb.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccfAT4Nb.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccfAT4Nb.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccfAT4Nb.debug.temp.o
+ .debug_info    0x0000000000000000      0x228 /tmp/cc0ObCXW.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x12a /tmp/cc0ObCXW.debug.temp.o
+ .debug_line    0x0000000000000000       0x5f /tmp/cc0ObCXW.debug.temp.o
+ .debug_str     0x0000000000000000      0x309 /tmp/cc0ObCXW.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x1ba /tmp/cc0ObCXW.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc0ObCXW.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc0ObCXW.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc0ObCXW.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccPULXeF.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccPULXeF.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccPULXeF.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc6KiO7R.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc6KiO7R.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc6KiO7R.debug.temp.o
+ .debug_info    0x0000000000000000      0x75d /tmp/ccDPma0x.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x1d3 /tmp/ccDPma0x.debug.temp.o
+ .debug_line    0x0000000000000000       0x7a /tmp/ccDPma0x.debug.temp.o
+ .debug_str     0x0000000000000000      0x654 /tmp/ccDPma0x.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x299 /tmp/ccDPma0x.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccDPma0x.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccDPma0x.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccDPma0x.debug.temp.o
+ .debug_info    0x0000000000000000      0xd9d /tmp/ccgwLrdm.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x294 /tmp/ccgwLrdm.debug.temp.o
+ .debug_line    0x0000000000000000       0x84 /tmp/ccgwLrdm.debug.temp.o
+ .debug_str     0x0000000000000000      0xa24 /tmp/ccgwLrdm.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x2bd /tmp/ccgwLrdm.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccgwLrdm.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccgwLrdm.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccgwLrdm.debug.temp.o
+ .debug_info    0x0000000000000000       0xb3 /tmp/ccndIfYJ.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x88 /tmp/ccndIfYJ.debug.temp.o
+ .debug_line    0x0000000000000000       0x4c /tmp/ccndIfYJ.debug.temp.o
+ .debug_str     0x0000000000000000      0x295 /tmp/ccndIfYJ.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x204 /tmp/ccndIfYJ.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccndIfYJ.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccndIfYJ.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccndIfYJ.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccwD853E.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccwD853E.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccwD853E.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccOXnBdC.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccOXnBdC.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccOXnBdC.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccqlDmSU.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccqlDmSU.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccqlDmSU.debug.temp.o
+ .debug_info    0x0000000000000000      0x183 /tmp/cc7ejUqE.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xea /tmp/cc7ejUqE.debug.temp.o
+ .debug_line    0x0000000000000000       0x56 /tmp/cc7ejUqE.debug.temp.o
+ .debug_str     0x0000000000000000      0x2b3 /tmp/cc7ejUqE.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x17f /tmp/cc7ejUqE.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc7ejUqE.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc7ejUqE.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc7ejUqE.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccIcQwUb.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccIcQwUb.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccIcQwUb.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cczrepf2.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cczrepf2.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cczrepf2.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cck6qJe9.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cck6qJe9.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cck6qJe9.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cch9nYcD.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cch9nYcD.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cch9nYcD.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccTzpCqv.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccTzpCqv.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccTzpCqv.debug.temp.o
+ .debug_info    0x0000000000000000      0x11a /tmp/ccwp954P.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xbe /tmp/ccwp954P.debug.temp.o
+ .debug_line    0x0000000000000000       0x51 /tmp/ccwp954P.debug.temp.o
+ .debug_str     0x0000000000000000      0x295 /tmp/ccwp954P.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x171 /tmp/ccwp954P.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccwp954P.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccwp954P.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccwp954P.debug.temp.o
+ .debug_info    0x0000000000000000      0x47a /tmp/ccHIv4m7.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x148 /tmp/ccHIv4m7.debug.temp.o
+ .debug_line    0x0000000000000000       0x4c /tmp/ccHIv4m7.debug.temp.o
+ .debug_str     0x0000000000000000      0x3c4 /tmp/ccHIv4m7.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x137 /tmp/ccHIv4m7.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccHIv4m7.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccHIv4m7.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccHIv4m7.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccmx69bT.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccmx69bT.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccmx69bT.debug.temp.o
+ .debug_info    0x0000000000000000      0x328 /tmp/ccfQAc1Y.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x141 /tmp/ccfQAc1Y.debug.temp.o
+ .debug_line    0x0000000000000000       0x5e /tmp/ccfQAc1Y.debug.temp.o
+ .debug_str     0x0000000000000000      0x3e1 /tmp/ccfQAc1Y.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x1cc /tmp/ccfQAc1Y.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccfQAc1Y.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccfQAc1Y.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccfQAc1Y.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cc2Mgl7m.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc2Mgl7m.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cc2Mgl7m.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccXkZnFq.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccXkZnFq.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccXkZnFq.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccGz7WM1.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccGz7WM1.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccGz7WM1.debug.temp.o
+ .debug_info    0x0000000000000000      0x1e7 /tmp/ccJoCc08.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x10a /tmp/ccJoCc08.debug.temp.o
+ .debug_line    0x0000000000000000       0x5a /tmp/ccJoCc08.debug.temp.o
+ .debug_str     0x0000000000000000      0x269 /tmp/ccJoCc08.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x1a8 /tmp/ccJoCc08.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccJoCc08.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccJoCc08.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccJoCc08.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccPPf6cO.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccPPf6cO.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccPPf6cO.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cchZnCCl.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cchZnCCl.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cchZnCCl.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccNGHNvy.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccNGHNvy.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccNGHNvy.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccRiYmQT.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccRiYmQT.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccRiYmQT.debug.temp.o
+ .debug_info    0x0000000000000000      0x6f3 /tmp/ccbaJDVi.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x1c9 /tmp/ccbaJDVi.debug.temp.o
+ .debug_line    0x0000000000000000       0x71 /tmp/ccbaJDVi.debug.temp.o
+ .debug_str     0x0000000000000000      0x6bc /tmp/ccbaJDVi.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x294 /tmp/ccbaJDVi.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccbaJDVi.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccbaJDVi.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccbaJDVi.debug.temp.o
+ .debug_info    0x0000000000000000      0x249 /tmp/ccS7KfuR.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x11b /tmp/ccS7KfuR.debug.temp.o
+ .debug_line    0x0000000000000000       0x64 /tmp/ccS7KfuR.debug.temp.o
+ .debug_str     0x0000000000000000      0x318 /tmp/ccS7KfuR.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x222 /tmp/ccS7KfuR.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccS7KfuR.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccS7KfuR.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccS7KfuR.debug.temp.o
+ .debug_info    0x0000000000000000      0x13c /tmp/cckFSvws.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x98 /tmp/cckFSvws.debug.temp.o
+ .debug_line    0x0000000000000000       0x5e /tmp/cckFSvws.debug.temp.o
+ .debug_str     0x0000000000000000      0x2bb /tmp/cckFSvws.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x237 /tmp/cckFSvws.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/cckFSvws.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cckFSvws.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/cckFSvws.debug.temp.o
+ .debug_info    0x0000000000000000      0x1d1 /tmp/ccy6xk4q.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xb9 /tmp/ccy6xk4q.debug.temp.o
+ .debug_line    0x0000000000000000       0x5e /tmp/ccy6xk4q.debug.temp.o
+ .debug_str     0x0000000000000000      0x30c /tmp/ccy6xk4q.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x20f /tmp/ccy6xk4q.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccy6xk4q.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccy6xk4q.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccy6xk4q.debug.temp.o
+ .comment       0x0000000000000000       0x2c /tmp/ccARz5Oh.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccARz5Oh.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /tmp/ccARz5Oh.debug.temp.o
+ .text          0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+ .data          0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+ .bss           0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+ .comment       0x0000000000000000       0x2c /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+ .note.gnu.property
+                0x0000000000000000       0x20 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+ .text          0x0000000000000000       0x90 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SetJumpLongJump.obj)
+ .data          0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SetJumpLongJump.obj)
+ .bss           0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SetJumpLongJump.obj)
+ .text          0x0000000000000000       0x30 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwitchStack.obj)
+ .data          0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwitchStack.obj)
+ .bss           0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwitchStack.obj)
+ .text          0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuBreakpoint.obj)
+ .data          0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuBreakpoint.obj)
+ .bss           0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuBreakpoint.obj)
+ .text          0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .data          0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .bss           0x0000000000000000        0x0 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInvalidateDataCacheEntryByMVA
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCleanDataCacheEntryByMVA
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCleanDataCacheEntryToPoUByMVA
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInvalidateInstructionCacheEntryToPoUByMVA
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCleanInvalidateDataCacheEntryByMVA
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInvalidateDataCacheEntryBySetWay
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCleanInvalidateDataCacheEntryBySetWay
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCleanDataCacheEntryBySetWay
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInvalidateInstructionCache
+                0x0000000000000000       0x10 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableMmu
+                0x0000000000000000       0x88 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableMmu
+                0x0000000000000000       0x74 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableCachesAndMmu
+                0x0000000000000000       0x6c /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmMmuEnabled
+                0x0000000000000000       0x34 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableDataCache
+                0x0000000000000000       0x68 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableDataCache
+                0x0000000000000000       0x68 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableInstructionCache
+                0x0000000000000000       0x68 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableInstructionCache
+                0x0000000000000000       0x68 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableAlignmentCheck
+                0x0000000000000000       0x58 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableAlignmentCheck
+                0x0000000000000000       0x68 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableStackAlignmentCheck
+                0x0000000000000000       0x58 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableStackAlignmentCheck
+                0x0000000000000000       0x68 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableBranchPrediction
+                0x0000000000000000        0x4 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableBranchPrediction
+                0x0000000000000000        0x4 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.AArch64AllDataCachesOperation
+                0x0000000000000000       0xa8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDataMemoryBarrier
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDataSynchronizationBarrier
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInstructionSynchronizationBarrier
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmWriteVBar
+                0x0000000000000000       0x34 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadVBar
+                0x0000000000000000       0x30 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableVFP
+                0x0000000000000000       0x64 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCallWFI
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadMpidr
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmWriteTpidrurw
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmIsArchTimerImplemented
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmWriteHcr
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadHcr
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadCurrentEL
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadCntHctl
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmWriteCntHctl
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Dfr0
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Dfr1
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Isar0
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Isar1
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Isar2
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Mmfr0
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Mmfr1
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Mmfr2
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Pfr0
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Pfr1
+                0x0000000000000000        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+START GROUP
+LOAD /tmp/ccupgoOE.ltrans0.ltrans.o
+LOAD /tmp/ccB7L09W.debug.temp.o
+LOAD /tmp/cckm8iuR.debug.temp.o
+LOAD /tmp/cc6oKRub.debug.temp.o
+LOAD /tmp/ccLmW2WO.debug.temp.o
+LOAD /tmp/ccHEpc0c.debug.temp.o
+LOAD /tmp/ccS91ey5.debug.temp.o
+LOAD /tmp/ccfhqu4v.debug.temp.o
+LOAD /tmp/cchAx4f7.debug.temp.o
+LOAD /tmp/cc7EVVgQ.debug.temp.o
+LOAD /tmp/cc8fliuq.debug.temp.o
+LOAD /tmp/cct3YmxL.debug.temp.o
+LOAD /tmp/cckdTTmz.debug.temp.o
+LOAD /tmp/cc747Lkw.debug.temp.o
+LOAD /tmp/ccCvaBEv.debug.temp.o
+LOAD /tmp/ccX8dYTA.debug.temp.o
+LOAD /tmp/cc6ctvUw.debug.temp.o
+LOAD /tmp/cc8Qo6qn.debug.temp.o
+LOAD /tmp/ccRZpVXn.debug.temp.o
+LOAD /tmp/ccAZmtiZ.debug.temp.o
+LOAD /tmp/ccmxr8fk.debug.temp.o
+LOAD /tmp/cctOJGHV.debug.temp.o
+LOAD /tmp/ccKKMIxQ.debug.temp.o
+LOAD /tmp/ccQXU7Ns.debug.temp.o
+LOAD /tmp/ccjjVYbi.debug.temp.o
+LOAD /tmp/ccVx7cdO.debug.temp.o
+LOAD /tmp/cc9KKKu0.debug.temp.o
+LOAD /tmp/cc3o9gCu.debug.temp.o
+LOAD /tmp/ccY8TsG7.debug.temp.o
+LOAD /tmp/ccZhUhPB.debug.temp.o
+LOAD /tmp/ccfAT4Nb.debug.temp.o
+LOAD /tmp/cc0ObCXW.debug.temp.o
+LOAD /tmp/ccPULXeF.debug.temp.o
+LOAD /tmp/cc6KiO7R.debug.temp.o
+LOAD /tmp/ccDPma0x.debug.temp.o
+LOAD /tmp/ccgwLrdm.debug.temp.o
+LOAD /tmp/ccndIfYJ.debug.temp.o
+LOAD /tmp/ccwD853E.debug.temp.o
+LOAD /tmp/ccOXnBdC.debug.temp.o
+LOAD /tmp/ccqlDmSU.debug.temp.o
+LOAD /tmp/cc7ejUqE.debug.temp.o
+LOAD /tmp/ccIcQwUb.debug.temp.o
+LOAD /tmp/cczrepf2.debug.temp.o
+LOAD /tmp/cck6qJe9.debug.temp.o
+LOAD /tmp/cch9nYcD.debug.temp.o
+LOAD /tmp/ccTzpCqv.debug.temp.o
+LOAD /tmp/ccwp954P.debug.temp.o
+LOAD /tmp/ccHIv4m7.debug.temp.o
+LOAD /tmp/ccmx69bT.debug.temp.o
+LOAD /tmp/ccfQAc1Y.debug.temp.o
+LOAD /tmp/cc2Mgl7m.debug.temp.o
+LOAD /tmp/ccXkZnFq.debug.temp.o
+LOAD /tmp/ccGz7WM1.debug.temp.o
+LOAD /tmp/ccJoCc08.debug.temp.o
+LOAD /tmp/ccPPf6cO.debug.temp.o
+LOAD /tmp/cchZnCCl.debug.temp.o
+LOAD /tmp/ccNGHNvy.debug.temp.o
+LOAD /tmp/ccRiYmQT.debug.temp.o
+LOAD /tmp/ccbaJDVi.debug.temp.o
+LOAD /tmp/ccS7KfuR.debug.temp.o
+LOAD /tmp/cckFSvws.debug.temp.o
+LOAD /tmp/ccy6xk4q.debug.temp.o
+LOAD /tmp/ccARz5Oh.debug.temp.o
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/CryptoBinPkg/Driver/e6ed744a-8db0-42b8-a507-8909782ed201/OUTPUT/CryptoPei.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/OemHookStatusCodeLibNull/OemHookStatusCodeLibNull/OUTPUT/OemHookStatusCodeLibNull.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseDebugPrintErrorLevelLib/BaseDebugPrintErrorLevelLib/OUTPUT/BaseDebugPrintErrorLevelLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/PeiReportStatusCodeLib/PeiReportStatusCodeLib/OUTPUT/PeiReportStatusCodeLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/PeiServicesTablePointerLib/PeiServicesTablePointerLib/OUTPUT/PeiServicesTablePointerLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/PeiHobLib/PeiHobLib/OUTPUT/PeiHobLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/PeiMemoryAllocationLib/PeiMemoryAllocationLib/OUTPUT/PeiMemoryAllocationLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BasePcdLibNull/BasePcdLibNull/OUTPUT/BasePcdLibNull.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/PeiDxeDebugLibReportStatusCode/PeiDxeDebugLibReportStatusCode/OUTPUT/PeiDxeDebugLibReportStatusCode.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/PeiServicesLib/PeiServicesLib/OUTPUT/PeiServicesLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseTimerLibNullTemplate/BaseTimerLibNullTemplate/OUTPUT/BaseTimerLibNullTemplate.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/FltUsedLib/FltUsedLib/OUTPUT/FltUsedLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/PeiRngLib/PeiRngLib/OUTPUT/PeiRngLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BasePrintLib/BasePrintLib/OUTPUT/BasePrintLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseSynchronizationLib/BaseSynchronizationLib/OUTPUT/BaseSynchronizationLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/IntrinsicLib/IntrinsicLib/OUTPUT/BaseIntrinsicLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/OpensslLib/OpensslLib/OUTPUT/OpensslLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestResultReportLib/UnitTestResultReportLibDebugLib/OUTPUT/UnitTestResultReportLibDebugLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestPersistenceLibNull/UnitTestPersistenceLibNull/OUTPUT/UnitTestPersistenceLibNull.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/OpensslPkg/Library/BaseCryptLib/PeiCryptLib/OUTPUT/PeiCryptLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestLib/UnitTestLib/OUTPUT/UnitTestLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/PeimEntryPoint/PeimEntryPoint/OUTPUT/PeimEntryPoint.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/CryptoPkg/Library/TlsLibNull/TlsLibNull/OUTPUT/TlsLibNull.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/CompilerIntrinsicsLib/CompilerIntrinsicsLib/OUTPUT/CompilerIntrinsicsLib.lib
+LOAD /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/UnitTestFrameworkPkg/Library/UnitTestDebugAssertLib/UnitTestDebugAssertLib/OUTPUT/UnitTestDebugAssertLib.lib
+END GROUP
+                0x0000000000000228                . = PECOFF_HEADER_SIZE
+
+.gnu.version_d  0x0000000000000228        0x0
+ .gnu.version_d
+                0x0000000000000228        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+
+.gnu.version    0x0000000000000228        0x0
+ .gnu.version   0x0000000000000228        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+
+.gnu.version_r  0x0000000000000228        0x0
+ .gnu.version_r
+                0x0000000000000228        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+
+.text           0x0000000000000240     0x37e0
+ *(.entry)
+ *(.text .text.* .stub .gnu.linkonce.t.*)
+ .text.memset   0x0000000000000240       0x24 /tmp/ccupgoOE.ltrans0.ltrans.o
+                0x0000000000000240                memset
+ .text.DebugPrintLevelEnabled
+                0x0000000000000264        0x8 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.CryptoServiceGetCryptoVersion
+                0x000000000000026c        0xc /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.InternalSafeStringNoAsciiStrOverlap
+                0x0000000000000278       0x40 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.AsciiStrnLenS
+                0x00000000000002b8       0x3c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.DebugPrintEnabled
+                0x00000000000002f4        0x8 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha1GetContextSize
+                0x00000000000002fc        0xc /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha256GetContextSize
+                0x0000000000000308        0xc /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha384GetContextSize
+                0x0000000000000314        0xc /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha384Init
+                0x0000000000000320       0xc4 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.sha1_block_data_order
+                0x00000000000003e4      0x2e8 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.sha256_block_data_order
+                0x00000000000006cc      0x248 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.sha512_block_data_order
+                0x0000000000000914      0x284 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.OPENSSL_cleanse
+                0x0000000000000b98       0x18 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.PeiServicesInstallPpi.constprop.0
+                0x0000000000000bb0       0x30 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.InternalMemSetMem.constprop.0
+                0x0000000000000be0       0xa0 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.UnitTestLogFailure.constprop.0
+                0x0000000000000c80       0x4c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.UnitTestDebugAssert
+                0x0000000000000ccc       0x9c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Pkcs5HashPassword
+                0x0000000000000d68       0x34 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.ReadUnaligned16
+                0x0000000000000d9c       0x64 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.ReadUnaligned32
+                0x0000000000000e00       0x58 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.ReadUnaligned64
+                0x0000000000000e58       0x58 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.SetMem.constprop.0.isra.0
+                0x0000000000000eb0       0x5c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha1Init
+                0x0000000000000f0c       0x7c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha1Final
+                0x0000000000000f88      0x19c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha256Init
+                0x0000000000001124       0xa8 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.SHA256_Final
+                0x00000000000011cc      0x178 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha256Final
+                0x0000000000001344       0x44 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.SHA512_Final
+                0x0000000000001388      0x264 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha384Final
+                0x00000000000015ec       0x44 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.WriteUnaligned32.isra.0
+                0x0000000000001630       0x90 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.WriteUnaligned64.isra.0
+                0x00000000000016c0       0x34 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.CopyMem.isra.0
+                0x00000000000016f4      0x26c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha1Duplicate
+                0x0000000000001960       0x48 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha1Update
+                0x00000000000019a8      0x164 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha256Duplicate
+                0x0000000000001b0c       0x48 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha384Duplicate
+                0x0000000000001b54       0x48 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.SHA256_Update.part.0
+                0x0000000000001b9c      0x140 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha256Update
+                0x0000000000001cdc       0x48 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha256HashAll
+                0x0000000000001d24       0xec /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.SHA512_Update
+                0x0000000000001e10      0x128 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha384Update
+                0x0000000000001f38       0x3c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.Sha384HashAll
+                0x0000000000001f74      0x140 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.DebugPrintMarker.constprop.0
+                0x00000000000020b4      0x49c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.DebugPrint
+                0x0000000000002550       0x60 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text._ModuleEntryPoint
+                0x00000000000025b0      0x208 /tmp/ccupgoOE.ltrans0.ltrans.o
+                0x00000000000025b0                _ModuleEntryPoint
+ .text.AsciiStrCpyS
+                0x00000000000027b8      0x140 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.UnitTestLog
+                0x00000000000028f8       0x4c /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.AsciiStrCatS.constprop.0.isra.0
+                0x0000000000002944      0x150 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .text.__stack_chk_fail
+                0x0000000000002a94        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+                0x0000000000002a94                __stack_chk_fail
+ .text.ArmReadTpidrurw
+                0x0000000000002a9c        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+                0x0000000000002a9c                ArmReadTpidrurw
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.UnitTestLogFailure.constprop.0.str1.1
+                0x0000000000002aa4       0x26 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.UnitTestDebugAssert.str1.1
+                0x0000000000002aca       0x4f /tmp/ccupgoOE.ltrans0.ltrans.o
+                                         0x76 (size before relaxing)
+ .rodata.Pkcs5HashPassword.str1.1
+                0x0000000000002b19       0x29 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.ReadUnaligned16.str1.1
+                0x0000000000002b42       0x23 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.SetMem.constprop.0.isra.0.str1.1
+                0x0000000000002b65       0x48 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.CopyMem.isra.0.str1.1
+                0x0000000000002bad       0x92 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.DebugPrintMarker.constprop.0.str1.1
+                0x0000000000002c3f      0x218 /tmp/ccupgoOE.ltrans0.ltrans.o
+                                        0x221 (size before relaxing)
+ .rodata._ModuleEntryPoint.str1.1
+                0x0000000000002e57       0xf6 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.AsciiStrCpyS.str1.1
+                0x0000000000002f4d       0x16 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.AsciiStrnCatS.constprop.0.str1.1
+                0x0000000000002f63       0x43 /tmp/ccupgoOE.ltrans0.ltrans.o
+ *fill*         0x0000000000002fa6        0x2 
+ .rodata.mEdkiiCrypto
+                0x0000000000002fa8      0x670 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.__func__.13
+                0x0000000000003618        0xd /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.__func__.0.lto_priv.0
+                0x0000000000003625       0x13 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.__func__.14
+                0x0000000000003638        0xe /tmp/ccupgoOE.ltrans0.ltrans.o
+ *fill*         0x0000000000003646        0x2 
+ .rodata.K512   0x0000000000003648      0x280 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.K256   0x00000000000038c8      0x100 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.__func__.0.lto_priv.1
+                0x00000000000039c8        0xc /tmp/ccupgoOE.ltrans0.ltrans.o
+ .rodata.__func__.15
+                0x00000000000039d4        0xd /tmp/ccupgoOE.ltrans0.ltrans.o
+ *fill*         0x00000000000039e1        0x7 
+ .rodata.mEdkiiCryptoPpiList
+                0x00000000000039e8       0x18 /tmp/ccupgoOE.ltrans0.ltrans.o
+ *(.got .got.*)
+ .got           0x0000000000003a00        0x8 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+                0x0000000000003a00                _GLOBAL_OFFSET_TABLE_
+ .got.plt       0x0000000000003a08       0x18 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ *:AutoGen.obj(.data.g*Guid)
+
+.plt            0x0000000000003a20        0x0
+ .plt           0x0000000000003a20        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+
+.data           0x0000000000003a20       0x50
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data.rel.ro   0x0000000000003a20        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .data.gEfiCallerIdGuid
+                0x0000000000003a20       0x10 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .data.gEfiStatusCodeDataTypeDebugGuid
+                0x0000000000003a30       0x10 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .data.memset_func
+                0x0000000000003a40        0x8 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .data.gEdkiiCryptoPpiGuid
+                0x0000000000003a48       0x10 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .data.gEfiPeiMemoryDiscoveredPpiGuid
+                0x0000000000003a58       0x10 /tmp/ccupgoOE.ltrans0.ltrans.o
+ *(.bss .bss.*)
+ .bss.__stack_chk_guard
+                0x0000000000003a68        0x8 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+                0x0000000000003a68                __stack_chk_guard
+
+.eh_frame
+ *(.eh_frame)
+
+.dynamic        0x0000000000003a70       0xd0
+ *(.dynamic)
+ .dynamic       0x0000000000003a70       0xd0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+                0x0000000000003a70                _DYNAMIC
+
+.dynbss         0x0000000000003b40        0x0
+ .dynbss        0x0000000000003b40        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+
+.rela           0x0000000000003b40      0x210
+ *(.rela .rela.*)
+ .rela.got      0x0000000000003b40        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .rela.plt      0x0000000000003b40        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .rela.bss      0x0000000000003b40        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .rela.data.rel.ro
+                0x0000000000003b40        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .rela.ifunc    0x0000000000003b40        0x0 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .rela.rodata.mEdkiiCrypto
+                0x0000000000003b40      0x1c8 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .rela.data.memset_func
+                0x0000000000003d08       0x18 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+ .rela.rodata.mEdkiiCryptoPpiList
+                0x0000000000003d20       0x30 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+
+.hii
+ *(.hii)
+
+.got            0x0000000000003d50        0x0
+ *(.got)
+                0x0000000000000001                ASSERT ((SIZEOF (.got) == 0x0), Unexpected GOT entries detected!)
+
+.got.plt        0x0000000000003d50        0x0
+ *(.got.plt)
+                0x0000000000000001                ASSERT ((((SIZEOF (.got.plt) == 0x0) || (SIZEOF (.got.plt) == 0xc)) || (SIZEOF (.got.plt) == 0x18)), Unexpected GOT/PLT entries detected!)
+
+.build-id       0x0000000000003d50       0x24
+ *(.note.gnu.build-id)
+ .note.gnu.build-id
+                0x0000000000003d50       0x24 /__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto/liblto-aarch64.a
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.interp)
+ *(.dynsym)
+ *(.dynstr)
+ *(.hash .gnu.hash)
+ *(.comment)
+                0x0000000000000228                PECOFF_HEADER_SIZE = 0x228
+OUTPUT(/__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/CryptoBinPkg/Driver/e6ed744a-8db0-42b8-a507-8909782ed201/DEBUG/CryptoPei.dll elf64-littleaarch64)
+LOAD linker stubs
+
+.debug_info     0x0000000000000000    0x185f1
+ .debug_info    0x0000000000000000     0x3c10 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .debug_info    0x0000000000003c10      0x14b /tmp/ccB7L09W.debug.temp.o
+                0x0000000000003c10                MemoryIntrinsics.c.2ec31b46
+ .debug_info    0x0000000000003d5b     0x10cf /tmp/cckm8iuR.debug.temp.o
+                0x0000000000003d5b                PeimEntryPoint.c.528994fd
+ .debug_info    0x0000000000004e2a       0xf2 /tmp/cc6oKRub.debug.temp.o
+                0x0000000000004e2a                memcpy.c.fd7ff3e6
+ .debug_info    0x0000000000004f1c      0x2a3 /tmp/ccLmW2WO.debug.temp.o
+                0x0000000000004f1c                UnitTestDebugAssertLib.c.d91b4b44
+ .debug_info    0x00000000000051bf     0x2276 /tmp/ccHEpc0c.debug.temp.o
+                0x00000000000051bf                AutoGen.c.1da8b7c7
+ .debug_info    0x0000000000007435     0x363f /tmp/ccS91ey5.debug.temp.o
+                0x0000000000007435                CryptoPei.c.746796ae
+ .debug_info    0x000000000000aa74     0x273e /tmp/ccfhqu4v.debug.temp.o
+                0x000000000000aa74                Crypto.c.4641dc7e
+ .debug_info    0x000000000000d1b2      0x32b /tmp/cc7EVVgQ.debug.temp.o
+                0x000000000000d1b2                MemLibGeneric.c.e2680d7a
+ .debug_info    0x000000000000d4dd      0x136 /tmp/cc8fliuq.debug.temp.o
+                0x000000000000d4dd                SetMem.c.78aabab3
+ .debug_info    0x000000000000d613      0x20d /tmp/cct3YmxL.debug.temp.o
+                0x000000000000d613                LongJump.c.39b8bc0b
+ .debug_info    0x000000000000d820      0x1df /tmp/cckdTTmz.debug.temp.o
+                0x000000000000d820                SetJump.c.b032120d
+ .debug_info    0x000000000000d9ff      0x101 /tmp/cc747Lkw.debug.temp.o
+                0x000000000000d9ff                LShiftU64.c.41b9a85f
+ .debug_info    0x000000000000db00     0x109d /tmp/ccCvaBEv.debug.temp.o
+                0x000000000000db00                SafeString.c.d1ecb6b2
+ .debug_info    0x000000000000eb9d      0x80a /tmp/ccX8dYTA.debug.temp.o
+                0x000000000000eb9d                String.c.31fdbf92
+ .debug_info    0x000000000000f3a7      0x2d6 /tmp/cc6ctvUw.debug.temp.o
+                0x000000000000f3a7                Math64.c.29304a22
+ .debug_info    0x000000000000f67d      0x705 /tmp/ccKKMIxQ.debug.temp.o
+                0x000000000000f67d                DebugLib.c.fdc44d26
+ .debug_info    0x000000000000fd82     0x18b1 /tmp/ccQXU7Ns.debug.temp.o
+                0x000000000000fd82                PeiServicesLib.c.f9637877
+ .debug_info    0x0000000000011633      0x2ba /tmp/cc9KKKu0.debug.temp.o
+                0x0000000000011633                CryptSha1.c.e646b2ff
+ .debug_info    0x00000000000118ed      0x2a8 /tmp/cc3o9gCu.debug.temp.o
+                0x00000000000118ed                CryptSha256.c.9177636f
+ .debug_info    0x0000000000011b95      0x405 /tmp/ccY8TsG7.debug.temp.o
+                0x0000000000011b95                CryptSha512.c.cd8531fd
+ .debug_info    0x0000000000011f9a      0x14e /tmp/ccZhUhPB.debug.temp.o
+                0x0000000000011f9a                CryptPkcs5Pbkdf2Null.c.defed6dd
+ .debug_info    0x00000000000120e8      0x9e0 /tmp/ccPULXeF.debug.temp.o
+                0x00000000000120e8                Assert.c.e16d5ca2
+ .debug_info    0x0000000000012ac8      0x6cd /tmp/cc6KiO7R.debug.temp.o
+                0x0000000000012ac8                Log.c.08ff6be6
+ .debug_info    0x0000000000013195     0x15de /tmp/ccwD853E.debug.temp.o
+                0x0000000000013195                ReportStatusCodeLib.c.f538cc0a
+ .debug_info    0x0000000000014773     0x103e /tmp/ccOXnBdC.debug.temp.o
+                0x0000000000014773                PeiServicesTablePointer.c.1593936e
+ .debug_info    0x00000000000157b1      0x72c /tmp/ccqlDmSU.debug.temp.o
+                0x00000000000157b1                MemoryAllocationLib.c.b5e81adc
+ .debug_info    0x0000000000015edd      0x105 /tmp/ccIcQwUb.debug.temp.o
+                0x0000000000015edd                ZeroMemWrapper.c.de675bb6
+ .debug_info    0x0000000000015fe2      0x120 /tmp/cczrepf2.debug.temp.o
+                0x0000000000015fe2                SetMemWrapper.c.a1979067
+ .debug_info    0x0000000000016102      0x11a /tmp/cck6qJe9.debug.temp.o
+                0x0000000000016102                CopyMemWrapper.c.3598e724
+ .debug_info    0x000000000001621c      0x274 /tmp/cch9nYcD.debug.temp.o
+                0x000000000001621c                MemLibGuid.c.b541293e
+ .debug_info    0x0000000000016490      0x154 /tmp/ccTzpCqv.debug.temp.o
+                0x0000000000016490                CopyMem.c.617ef357
+ .debug_info    0x00000000000165e4       0xa8 /tmp/ccmx69bT.debug.temp.o
+                0x00000000000165e4                CpuDeadLoop.c.111ff79d
+ .debug_info    0x000000000001668c      0x289 /tmp/cc2Mgl7m.debug.temp.o
+                0x000000000001668c                Unaligned.c.dcaaed79
+ .debug_info    0x0000000000016915      0x5c0 /tmp/ccXkZnFq.debug.temp.o
+                0x0000000000016915                PrintLib.c.9a1a52ce
+ .debug_info    0x0000000000016ed5      0x79c /tmp/ccGz7WM1.debug.temp.o
+                0x0000000000016ed5                PrintLibInternal.c.b10d9bf6
+ .debug_info    0x0000000000017671      0x2ff /tmp/ccPPf6cO.debug.temp.o
+                0x0000000000017671                sha1dgst.c.d1d0df0d
+ .debug_info    0x0000000000017970      0x48b /tmp/cchZnCCl.debug.temp.o
+                0x0000000000017970                sha256.c.1a8ad7ac
+ .debug_info    0x0000000000017dfb      0x508 /tmp/ccNGHNvy.debug.temp.o
+                0x0000000000017dfb                sha512.c.e9c6a13d
+ .debug_info    0x0000000000018303      0x10b /tmp/ccRiYmQT.debug.temp.o
+                0x0000000000018303                mem_clr.c.f633a947
+ .debug_info    0x000000000001840e      0x122 /tmp/ccARz5Oh.debug.temp.o
+                0x000000000001840e                DivU64x32Remainder.c.02278f48
+ .debug_info    0x0000000000018530       0xc1 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+
+.debug_abbrev   0x0000000000000000     0x36a7
+ .debug_abbrev  0x0000000000000000      0x24a /tmp/ccupgoOE.ltrans0.ltrans.o
+ .debug_abbrev  0x000000000000024a       0xb5 /tmp/ccB7L09W.debug.temp.o
+ .debug_abbrev  0x00000000000002ff      0x1dc /tmp/cckm8iuR.debug.temp.o
+ .debug_abbrev  0x00000000000004db       0xaa /tmp/cc6oKRub.debug.temp.o
+ .debug_abbrev  0x0000000000000585      0x113 /tmp/ccLmW2WO.debug.temp.o
+ .debug_abbrev  0x0000000000000698      0x270 /tmp/ccHEpc0c.debug.temp.o
+ .debug_abbrev  0x0000000000000908      0x26c /tmp/ccS91ey5.debug.temp.o
+ .debug_abbrev  0x0000000000000b74      0x195 /tmp/ccfhqu4v.debug.temp.o
+ .debug_abbrev  0x0000000000000d09       0xf0 /tmp/cc7EVVgQ.debug.temp.o
+ .debug_abbrev  0x0000000000000df9       0xa1 /tmp/cc8fliuq.debug.temp.o
+ .debug_abbrev  0x0000000000000e9a       0xbb /tmp/cct3YmxL.debug.temp.o
+ .debug_abbrev  0x0000000000000f55       0xbb /tmp/cckdTTmz.debug.temp.o
+ .debug_abbrev  0x0000000000001010       0xb2 /tmp/cc747Lkw.debug.temp.o
+ .debug_abbrev  0x00000000000010c2      0x1da /tmp/ccCvaBEv.debug.temp.o
+ .debug_abbrev  0x000000000000129c      0x157 /tmp/ccX8dYTA.debug.temp.o
+ .debug_abbrev  0x00000000000013f3       0xd0 /tmp/cc6ctvUw.debug.temp.o
+ .debug_abbrev  0x00000000000014c3      0x279 /tmp/ccKKMIxQ.debug.temp.o
+ .debug_abbrev  0x000000000000173c      0x285 /tmp/ccQXU7Ns.debug.temp.o
+ .debug_abbrev  0x00000000000019c1       0xf0 /tmp/cc9KKKu0.debug.temp.o
+ .debug_abbrev  0x0000000000001ab1       0xf1 /tmp/cc3o9gCu.debug.temp.o
+ .debug_abbrev  0x0000000000001ba2      0x138 /tmp/ccY8TsG7.debug.temp.o
+ .debug_abbrev  0x0000000000001cda       0x9d /tmp/ccZhUhPB.debug.temp.o
+ .debug_abbrev  0x0000000000001d77      0x24a /tmp/ccPULXeF.debug.temp.o
+ .debug_abbrev  0x0000000000001fc1      0x235 /tmp/cc6KiO7R.debug.temp.o
+ .debug_abbrev  0x00000000000021f6      0x2a2 /tmp/ccwD853E.debug.temp.o
+ .debug_abbrev  0x0000000000002498      0x1a9 /tmp/ccOXnBdC.debug.temp.o
+ .debug_abbrev  0x0000000000002641      0x1c0 /tmp/ccqlDmSU.debug.temp.o
+ .debug_abbrev  0x0000000000002801       0xb8 /tmp/ccIcQwUb.debug.temp.o
+ .debug_abbrev  0x00000000000028b9       0xb8 /tmp/cczrepf2.debug.temp.o
+ .debug_abbrev  0x0000000000002971       0xbe /tmp/cck6qJe9.debug.temp.o
+ .debug_abbrev  0x0000000000002a2f      0x107 /tmp/cch9nYcD.debug.temp.o
+ .debug_abbrev  0x0000000000002b36       0x8f /tmp/ccTzpCqv.debug.temp.o
+ .debug_abbrev  0x0000000000002bc5       0x71 /tmp/ccmx69bT.debug.temp.o
+ .debug_abbrev  0x0000000000002c36       0xcf /tmp/cc2Mgl7m.debug.temp.o
+ .debug_abbrev  0x0000000000002d05      0x172 /tmp/ccXkZnFq.debug.temp.o
+ .debug_abbrev  0x0000000000002e77      0x1b7 /tmp/ccGz7WM1.debug.temp.o
+ .debug_abbrev  0x000000000000302e      0x18e /tmp/ccPPf6cO.debug.temp.o
+ .debug_abbrev  0x00000000000031bc      0x15b /tmp/cchZnCCl.debug.temp.o
+ .debug_abbrev  0x0000000000003317      0x1bc /tmp/ccNGHNvy.debug.temp.o
+ .debug_abbrev  0x00000000000034d3       0xa6 /tmp/ccRiYmQT.debug.temp.o
+ .debug_abbrev  0x0000000000003579       0xb2 /tmp/ccARz5Oh.debug.temp.o
+ .debug_abbrev  0x000000000000362b       0x7c /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+
+.debug_loclists
+                0x0000000000000000     0x5ad2
+ .debug_loclists
+                0x0000000000000000     0x5ad2 /tmp/ccupgoOE.ltrans0.ltrans.o
+
+.debug_aranges  0x0000000000000000      0x410
+ .debug_aranges
+                0x0000000000000000      0x3e0 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .debug_aranges
+                0x00000000000003e0       0x30 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+
+.debug_rnglists
+                0x0000000000000000      0x4d0
+ .debug_rnglists
+                0x0000000000000000      0x4b9 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .debug_rnglists
+                0x00000000000004b9       0x17 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+
+.debug_line     0x0000000000000000     0x3f27
+ .debug_line    0x0000000000000000     0x2e8f /tmp/ccupgoOE.ltrans0.ltrans.o
+ .debug_line    0x0000000000002e8f       0x4c /tmp/ccB7L09W.debug.temp.o
+ .debug_line    0x0000000000002edb       0x93 /tmp/cckm8iuR.debug.temp.o
+ .debug_line    0x0000000000002f6e       0x3a /tmp/cc6oKRub.debug.temp.o
+ .debug_line    0x0000000000002fa8       0x5a /tmp/ccLmW2WO.debug.temp.o
+ .debug_line    0x0000000000003002       0x98 /tmp/ccHEpc0c.debug.temp.o
+ .debug_line    0x000000000000309a       0xbc /tmp/ccS91ey5.debug.temp.o
+ .debug_line    0x0000000000003156       0x6c /tmp/ccfhqu4v.debug.temp.o
+ .debug_line    0x00000000000031c2       0x48 /tmp/cc7EVVgQ.debug.temp.o
+ .debug_line    0x000000000000320a       0x4c /tmp/cc8fliuq.debug.temp.o
+ .debug_line    0x0000000000003256       0x56 /tmp/cct3YmxL.debug.temp.o
+ .debug_line    0x00000000000032ac       0x51 /tmp/cckdTTmz.debug.temp.o
+ .debug_line    0x00000000000032fd       0x51 /tmp/cc747Lkw.debug.temp.o
+ .debug_line    0x000000000000334e       0x6d /tmp/ccCvaBEv.debug.temp.o
+ .debug_line    0x00000000000033bb       0x63 /tmp/ccX8dYTA.debug.temp.o
+ .debug_line    0x000000000000341e       0x4c /tmp/cc6ctvUw.debug.temp.o
+ .debug_line    0x000000000000346a       0xa0 /tmp/ccKKMIxQ.debug.temp.o
+ .debug_line    0x000000000000350a       0xb0 /tmp/ccQXU7Ns.debug.temp.o
+ .debug_line    0x00000000000035ba       0x5e /tmp/cc9KKKu0.debug.temp.o
+ .debug_line    0x0000000000003618       0x5e /tmp/cc3o9gCu.debug.temp.o
+ .debug_line    0x0000000000003676       0x5e /tmp/ccY8TsG7.debug.temp.o
+ .debug_line    0x00000000000036d4       0x4c /tmp/ccZhUhPB.debug.temp.o
+ .debug_line    0x0000000000003720       0x80 /tmp/ccPULXeF.debug.temp.o
+ .debug_line    0x00000000000037a0       0x8e /tmp/cc6KiO7R.debug.temp.o
+ .debug_line    0x000000000000382e       0xcf /tmp/ccwD853E.debug.temp.o
+ .debug_line    0x00000000000038fd       0x8a /tmp/ccOXnBdC.debug.temp.o
+ .debug_line    0x0000000000003987       0x6d /tmp/ccqlDmSU.debug.temp.o
+ .debug_line    0x00000000000039f4       0x51 /tmp/ccIcQwUb.debug.temp.o
+ .debug_line    0x0000000000003a45       0x51 /tmp/cczrepf2.debug.temp.o
+ .debug_line    0x0000000000003a96       0x51 /tmp/cck6qJe9.debug.temp.o
+ .debug_line    0x0000000000003ae7       0x5a /tmp/cch9nYcD.debug.temp.o
+ .debug_line    0x0000000000003b41       0x43 /tmp/ccTzpCqv.debug.temp.o
+ .debug_line    0x0000000000003b84       0x4c /tmp/ccmx69bT.debug.temp.o
+ .debug_line    0x0000000000003bd0       0x51 /tmp/cc2Mgl7m.debug.temp.o
+ .debug_line    0x0000000000003c21       0x5f /tmp/ccXkZnFq.debug.temp.o
+ .debug_line    0x0000000000003c80       0x6d /tmp/ccGz7WM1.debug.temp.o
+ .debug_line    0x0000000000003ced       0x6c /tmp/ccPPf6cO.debug.temp.o
+ .debug_line    0x0000000000003d59       0x6c /tmp/cchZnCCl.debug.temp.o
+ .debug_line    0x0000000000003dc5       0x63 /tmp/ccNGHNvy.debug.temp.o
+ .debug_line    0x0000000000003e28       0x4c /tmp/ccRiYmQT.debug.temp.o
+ .debug_line    0x0000000000003e74       0x51 /tmp/ccARz5Oh.debug.temp.o
+ .debug_line    0x0000000000003ec5       0x62 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+
+.debug_str      0x0000000000000000     0x7c0c
+ .debug_str     0x0000000000000000      0x248 /tmp/ccupgoOE.ltrans0.ltrans.o
+                                        0x260 (size before relaxing)
+ .debug_str     0x0000000000000248      0x1d0 /tmp/ccB7L09W.debug.temp.o
+                                        0x27b (size before relaxing)
+ .debug_str     0x0000000000000418      0xc67 /tmp/cckm8iuR.debug.temp.o
+                                       0x10bc (size before relaxing)
+ .debug_str     0x000000000000107f        0x9 /tmp/cc6oKRub.debug.temp.o
+                                        0x23c (size before relaxing)
+ .debug_str     0x0000000000001088       0x84 /tmp/ccLmW2WO.debug.temp.o
+                                        0x307 (size before relaxing)
+ .debug_str     0x000000000000110c     0x2e35 /tmp/ccHEpc0c.debug.temp.o
+                                       0x3ede (size before relaxing)
+ .debug_str     0x0000000000003f41     0x1adf /tmp/ccS91ey5.debug.temp.o
+                                       0x38a1 (size before relaxing)
+ .debug_str     0x0000000000005a20       0x1e /tmp/ccfhqu4v.debug.temp.o
+                                       0x2990 (size before relaxing)
+ .debug_str     0x0000000000005a3e      0x10c /tmp/cc7EVVgQ.debug.temp.o
+                                        0x387 (size before relaxing)
+ .debug_str     0x0000000000005b4a       0x2d /tmp/cc8fliuq.debug.temp.o
+                                        0x297 (size before relaxing)
+ .debug_str     0x0000000000005b77       0x2a /tmp/cct3YmxL.debug.temp.o
+                                        0x2bf (size before relaxing)
+ .debug_str     0x0000000000005ba1      0x29f /tmp/cckdTTmz.debug.temp.o
+ .debug_str     0x0000000000005ba1       0x1e /tmp/cc747Lkw.debug.temp.o
+                                        0x290 (size before relaxing)
+ .debug_str     0x0000000000005bbf      0x3ac /tmp/ccCvaBEv.debug.temp.o
+                                        0x844 (size before relaxing)
+ .debug_str     0x0000000000005f6b      0x1da /tmp/ccX8dYTA.debug.temp.o
+                                        0x70e (size before relaxing)
+ .debug_str     0x0000000000006145      0x15c /tmp/cc6ctvUw.debug.temp.o
+                                        0x3d5 (size before relaxing)
+ .debug_str     0x00000000000062a1      0x259 /tmp/ccKKMIxQ.debug.temp.o
+                                        0x762 (size before relaxing)
+ .debug_str     0x00000000000064fa      0x40b /tmp/ccQXU7Ns.debug.temp.o
+                                       0x168e (size before relaxing)
+ .debug_str     0x0000000000006905       0x53 /tmp/cc9KKKu0.debug.temp.o
+                                        0x310 (size before relaxing)
+ .debug_str     0x0000000000006958       0x60 /tmp/cc3o9gCu.debug.temp.o
+                                        0x335 (size before relaxing)
+ .debug_str     0x00000000000069b8       0x8b /tmp/ccY8TsG7.debug.temp.o
+                                        0x3c7 (size before relaxing)
+ .debug_str     0x0000000000006a43       0x4a /tmp/ccZhUhPB.debug.temp.o
+                                        0x2d6 (size before relaxing)
+ .debug_str     0x0000000000006a8d      0x4e9 /tmp/ccPULXeF.debug.temp.o
+                                        0x75f (size before relaxing)
+ .debug_str     0x0000000000006f76       0x9c /tmp/cc6KiO7R.debug.temp.o
+                                        0x6b6 (size before relaxing)
+ .debug_str     0x0000000000007012      0x150 /tmp/ccwD853E.debug.temp.o
+                                       0x149b (size before relaxing)
+ .debug_str     0x0000000000007162       0x5b /tmp/ccOXnBdC.debug.temp.o
+                                       0x109b (size before relaxing)
+ .debug_str     0x00000000000071bd      0x242 /tmp/ccqlDmSU.debug.temp.o
+                                        0x7ba (size before relaxing)
+ .debug_str     0x00000000000073ff      0x28b /tmp/ccIcQwUb.debug.temp.o
+ .debug_str     0x00000000000073ff      0x295 /tmp/cczrepf2.debug.temp.o
+ .debug_str     0x00000000000073ff       0x13 /tmp/cck6qJe9.debug.temp.o
+                                        0x2a3 (size before relaxing)
+ .debug_str     0x0000000000007412       0xb3 /tmp/cch9nYcD.debug.temp.o
+                                        0x37a (size before relaxing)
+ .debug_str     0x00000000000074c5       0x43 /tmp/ccTzpCqv.debug.temp.o
+                                        0x2c0 (size before relaxing)
+ .debug_str     0x0000000000007508       0x1d /tmp/ccmx69bT.debug.temp.o
+                                        0x25c (size before relaxing)
+ .debug_str     0x0000000000007525       0x78 /tmp/cc2Mgl7m.debug.temp.o
+                                        0x347 (size before relaxing)
+ .debug_str     0x000000000000759d      0x18d /tmp/ccXkZnFq.debug.temp.o
+                                        0x49f (size before relaxing)
+ .debug_str     0x000000000000772a      0x1b2 /tmp/ccGz7WM1.debug.temp.o
+                                        0x6a1 (size before relaxing)
+ .debug_str     0x00000000000078dc       0x3b /tmp/ccPPf6cO.debug.temp.o
+                                        0x2a4 (size before relaxing)
+ .debug_str     0x0000000000007917       0x5c /tmp/cchZnCCl.debug.temp.o
+                                        0x2f5 (size before relaxing)
+ .debug_str     0x0000000000007973       0x61 /tmp/ccNGHNvy.debug.temp.o
+                                        0x315 (size before relaxing)
+ .debug_str     0x00000000000079d4       0x15 /tmp/ccRiYmQT.debug.temp.o
+                                        0x246 (size before relaxing)
+ .debug_str     0x00000000000079e9      0x2b0 /tmp/ccARz5Oh.debug.temp.o
+ .debug_str     0x00000000000079e9      0x223 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+                                        0x253 (size before relaxing)
+
+.debug_line_str
+                0x0000000000000000     0x1f24
+ .debug_line_str
+                0x0000000000000000      0x559 /tmp/ccupgoOE.ltrans0.ltrans.o
+                                        0x7e8 (size before relaxing)
+ .debug_line_str
+                0x0000000000000559       0xb0 /tmp/ccB7L09W.debug.temp.o
+                                        0x154 (size before relaxing)
+ .debug_line_str
+                0x0000000000000609      0x1e4 /tmp/cckm8iuR.debug.temp.o
+                                        0x290 (size before relaxing)
+ .debug_line_str
+                0x00000000000007ed       0xb5 /tmp/cc6oKRub.debug.temp.o
+                                         0xf8 (size before relaxing)
+ .debug_line_str
+                0x00000000000008a2       0xfc /tmp/ccLmW2WO.debug.temp.o
+                                        0x1f1 (size before relaxing)
+ .debug_line_str
+                0x000000000000099e       0x8a /tmp/ccHEpc0c.debug.temp.o
+                                        0x31e (size before relaxing)
+ .debug_line_str
+                0x0000000000000a28       0xdc /tmp/ccS91ey5.debug.temp.o
+                                        0x393 (size before relaxing)
+ .debug_line_str
+                0x0000000000000b04       0x26 /tmp/ccfhqu4v.debug.temp.o
+                                        0x1dd (size before relaxing)
+ .debug_line_str
+                0x0000000000000b2a       0xb6 /tmp/cc7EVVgQ.debug.temp.o
+                                        0x134 (size before relaxing)
+ .debug_line_str
+                0x0000000000000be0       0x3b /tmp/cc8fliuq.debug.temp.o
+                                        0x14a (size before relaxing)
+ .debug_line_str
+                0x0000000000000c1b       0xa0 /tmp/cct3YmxL.debug.temp.o
+                                        0x154 (size before relaxing)
+ .debug_line_str
+                0x0000000000000cbb       0x36 /tmp/cckdTTmz.debug.temp.o
+                                        0x13f (size before relaxing)
+ .debug_line_str
+                0x0000000000000cf1       0x38 /tmp/cc747Lkw.debug.temp.o
+                                        0x14c (size before relaxing)
+ .debug_line_str
+                0x0000000000000d29       0x95 /tmp/ccCvaBEv.debug.temp.o
+                                        0x1f9 (size before relaxing)
+ .debug_line_str
+                0x0000000000000dbe       0x35 /tmp/ccX8dYTA.debug.temp.o
+                                        0x1ce (size before relaxing)
+ .debug_line_str
+                0x0000000000000df3       0x35 /tmp/cc6ctvUw.debug.temp.o
+                                        0x132 (size before relaxing)
+ .debug_line_str
+                0x0000000000000e28      0x248 /tmp/ccKKMIxQ.debug.temp.o
+                                        0x3d7 (size before relaxing)
+ .debug_line_str
+                0x0000000000001070      0x170 /tmp/ccQXU7Ns.debug.temp.o
+                                        0x361 (size before relaxing)
+ .debug_line_str
+                0x00000000000011e0      0x116 /tmp/cc9KKKu0.debug.temp.o
+                                        0x1c8 (size before relaxing)
+ .debug_line_str
+                0x00000000000012f6       0x3c /tmp/cc3o9gCu.debug.temp.o
+                                        0x1cc (size before relaxing)
+ .debug_line_str
+                0x0000000000001332       0x3c /tmp/ccY8TsG7.debug.temp.o
+                                        0x1cc (size before relaxing)
+ .debug_line_str
+                0x000000000000136e       0x43 /tmp/ccZhUhPB.debug.temp.o
+                                        0x15c (size before relaxing)
+ .debug_line_str
+                0x00000000000013b1      0x110 /tmp/ccPULXeF.debug.temp.o
+                                        0x260 (size before relaxing)
+ .debug_line_str
+                0x00000000000014c1       0xb6 /tmp/cc6KiO7R.debug.temp.o
+                                        0x2ec (size before relaxing)
+ .debug_line_str
+                0x0000000000001577      0x1d4 /tmp/ccwD853E.debug.temp.o
+                                        0x4a9 (size before relaxing)
+ .debug_line_str
+                0x000000000000174b       0xe8 /tmp/ccOXnBdC.debug.temp.o
+                                        0x2a6 (size before relaxing)
+ .debug_line_str
+                0x0000000000001833       0xc5 /tmp/ccqlDmSU.debug.temp.o
+                                        0x21e (size before relaxing)
+ .debug_line_str
+                0x00000000000018f8       0x43 /tmp/ccIcQwUb.debug.temp.o
+                                        0x16d (size before relaxing)
+ .debug_line_str
+                0x000000000000193b       0x42 /tmp/cczrepf2.debug.temp.o
+                                        0x16b (size before relaxing)
+ .debug_line_str
+                0x000000000000197d       0x43 /tmp/cck6qJe9.debug.temp.o
+                                        0x16d (size before relaxing)
+ .debug_line_str
+                0x00000000000019c0       0x3f /tmp/cch9nYcD.debug.temp.o
+                                        0x188 (size before relaxing)
+ .debug_line_str
+                0x00000000000019ff       0x3c /tmp/ccTzpCqv.debug.temp.o
+                                        0x116 (size before relaxing)
+ .debug_line_str
+                0x0000000000001a3b       0x3a /tmp/ccmx69bT.debug.temp.o
+                                        0x13c (size before relaxing)
+ .debug_line_str
+                0x0000000000001a75       0x3c /tmp/cc2Mgl7m.debug.temp.o
+                                        0x14b (size before relaxing)
+ .debug_line_str
+                0x0000000000001ab1       0xaf /tmp/ccXkZnFq.debug.temp.o
+                                        0x194 (size before relaxing)
+ .debug_line_str
+                0x0000000000001b60       0xaa /tmp/ccGz7WM1.debug.temp.o
+                                        0x21e (size before relaxing)
+ .debug_line_str
+                0x0000000000001c0a       0xae /tmp/ccPPf6cO.debug.temp.o
+                                        0x231 (size before relaxing)
+ .debug_line_str
+                0x0000000000001cb8       0x43 /tmp/cchZnCCl.debug.temp.o
+                                        0x22c (size before relaxing)
+ .debug_line_str
+                0x0000000000001cfb       0x43 /tmp/ccNGHNvy.debug.temp.o
+                                        0x1e0 (size before relaxing)
+ .debug_line_str
+                0x0000000000001d3e       0x40 /tmp/ccRiYmQT.debug.temp.o
+                                        0x150 (size before relaxing)
+ .debug_line_str
+                0x0000000000001d7e       0x41 /tmp/ccARz5Oh.debug.temp.o
+                                        0x15e (size before relaxing)
+ .debug_line_str
+                0x0000000000001dbf      0x165 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)
+                                        0x1fd (size before relaxing)
+
+.debug_frame    0x0000000000000000      0xb58
+ .debug_frame   0x0000000000000000      0xb30 /tmp/ccupgoOE.ltrans0.ltrans.o
+ .debug_frame   0x0000000000000b30       0x28 /__w/1/s/Build/CryptoBin_TINY_SHA/RELEASE_GCC5/AARCH64/MdePkg/Library/StackCheckLibNull/StackCheckLibNull/OUTPUT/StackCheckLibNull.lib(StackCheckLibNullGcc.obj)

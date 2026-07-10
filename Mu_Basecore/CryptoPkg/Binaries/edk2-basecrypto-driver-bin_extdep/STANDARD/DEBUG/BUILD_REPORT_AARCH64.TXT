@@ -1,0 +1,2137 @@
+Platform Summary
+Platform Name:        CryptoBinPkg
+Platform DSC Path:    /__w/1/s/CryptoBinPkg/CryptoBinPkg.dsc
+Architectures:        AARCH64
+Tool Chain:           GCC5
+Target:               DEBUG
+SKUID:                DEFAULT
+DefaultStore:         STANDARD
+Output Path:          /__w/1/s/Build/CryptoBin_STANDARD
+Build Environment:    Linux-6.11.0-1018-azure-x86_64-with-glibc2.35
+Build Duration:       00:02:10
+AutoGen Duration:     00:00:05
+Make Duration:        00:02:06
+Report Content:       PCD, DEPEX, FLASH, BUILD_FLAGS, LIBRARY, FIXED_ADDRESS, HASH
+>======================================================================================================================<
+PCDs not used by modules or in conditional directives
+  *B  - PCD override in the build option
+  *P  - Platform scoped PCD override in DSC file
+  *F  - Platform scoped PCD override in FDF file
+========================================================================================================================
+
+gEfiCryptoPkgTokenSpaceGuid
+    PcdCryptoServiceFamilyEnable                   :  FIXED (PCD_CRYPTO_SERVICE_FAMILY_ENABLE) = {0x00}
+<======================================================================================================================>
+
+>======================================================================================================================<
+Platform Configuration Database Report
+  *B  - PCD override in the build option
+  *P  - Platform scoped PCD override in DSC file
+  *F  - Platform scoped PCD override in FDF file
+  *M  - Module scoped PCD override
+========================================================================================================================
+
+gEfiCryptoPkgTokenSpaceGuid
+    PcdCryptoServiceAeadAesGcmDecrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAeadAesGcmEncrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcDecrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcEncrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesGetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesInit                        :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServiceAsn1GetTag                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceAuthenticodeVerify             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceBigNumAdd                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumAddMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBits                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBytes                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCmp                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumConstTime                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumContextFree              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCopy                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumDiv                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumExpMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFree                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFromBin                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInit                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInverseMod               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsOdd                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsWord                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMod                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMulMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumNewContext               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumRShift                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSetUint                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSqrMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSub                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumToBin                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhComputeKey                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhFree                         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateParameter            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhNew                          :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhSetParameter                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDhComputeKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDsaSign                      :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServiceEcDsaVerify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceEcFree                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPrivateKeyFromPem         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPubKey                    :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServiceEcGetPublicKeyFromX509         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGroupFree                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetCurve                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetOrder                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcNewByNid                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointAdd                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointDeInit                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointEqual                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointGetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInvert                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsAtInfinity            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsOnCurve               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointMul                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetCompressedCoordinates   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServiceHmacSha256All                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceHmacSha256Duplicate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceHmacSha256Final                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceHmacSha256Free                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceHmacSha256New                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceHmacSha256SetKey               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceHmacSha256Update               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceHmacSha384All                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Duplicate            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Final                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Free                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384New                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384SetKey               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Update               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceImageTimestampVerify           :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceParallelHash256HashAll         :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServicePkcs1v2Decrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServicePkcs1v2Encrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServicePkcs5HashPassword              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServicePkcs7Encrypt                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServicePkcs7FreeSigners               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServicePkcs7GetAttachedContent        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7GetCertificatesList       :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServicePkcs7GetSigners                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7Sign                      :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServicePkcs7Verify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceRandomBytes                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceRandomSeed                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaCheckKey                    :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServiceRsaFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaGenerateKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetKey                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetPrivateKeyFromPem        :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServiceRsaGetPublicKeyFromX509        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceRsaNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceRsaOaepDecrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceRsaOaepEncrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaPkcs1Sign                   :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServiceRsaPkcs1Verify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceRsaPssSign                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceRsaPssVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceRsaSetKey                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha1Duplicate                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha1Final                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha1GetContextSize             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSha1HashAll                    :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServiceSha1Init                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha1Update                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha256Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha256Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha256GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha256HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha256Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha256Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha384Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha384Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha384GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha384HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha384Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha384Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha512Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha512Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha512GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha512HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha512Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceSha512Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSm3Duplicate                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Final                       :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3GetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3HashAll                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Init                        :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Update                      :  FIXED  (BOOLEAN) = 0
+ *P PcdCryptoServiceTlsCloseNotify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsCtrlTrafficIn               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsCtrlTrafficOut              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsCtxFree                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsCtxNew                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsDoHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetClientRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetCurrentCipher            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetCurrentCompressionId     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetExportKey                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetKeyMaterial              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetServerRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsGetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsHandleAlert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsInHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsInitialize                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsRead                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetCipherList               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetCompressionMethod        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetEcCurve                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetHostPrivateKeyEx         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetSignatureAlgoList        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetVerifyHost               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsSetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsShutdown                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceTlsWrite                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceVerifyEKUsInPkcs7Signature     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509ConstructCertificate       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509ConstructCertificateStack   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509ConstructCertificateStackV   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509FormatDateTime             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509Free                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetCertFromCertChain       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetCommonName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetExtendedBasicConstraints   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetExtendedKeyUsage        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetExtensionData           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetIssuerName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetKeyUsage                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetOrganizationName        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetSerialNumber            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetSignatureAlgorithm      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetSubjectName             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetTBSCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetValidity                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509GetVersion                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509StackFree                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509VerifyCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *P PcdCryptoServiceX509VerifyCertChain            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+
+gEfiMdePkgTokenSpaceGuid
+    PcdControlFlowEnforcementPropertyMask          :  FIXED   (UINT32) = 0x0 (0)
+    PcdDebugClearMemoryValue                       :  FIXED    (UINT8) = 0xAF (175)
+    PcdDebugPrintErrorLevel                        :  FIXED   (UINT32) = 0x80000000 (2147483648)
+ *P PcdDebugPropertyMask                           :  FIXED    (UINT8) = 0x0f (15)
+                                                           DEC DEFAULT = 0x0 (0)
+    PcdEnforceSecureRngAlgorithms                  :  FIXED  (BOOLEAN) = 1
+    PcdFixedDebugPrintErrorLevel                   :  FIXED   (UINT32) = 0xFFFFFFFF (4294967295)
+    PcdMaximumAsciiStringLength                    :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumLinkedListLength                     :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumUnicodeStringLength                  :  FIXED   (UINT32) = 0xF4240 (1000000)
+ *P PcdReportStatusCodePropertyMask                :  FIXED    (UINT8) = 0x06 (6)
+                                                           DEC DEFAULT = 0x0 (0)
+    PcdSpeculationBarrierType                      :  FIXED    (UINT8) = 0x01 (1)
+    PcdSpinLockTimeout                             :  FIXED   (UINT32) = 0x989680 (10000000)
+    PcdVerifyNodeInList                            :   FLAG  (BOOLEAN) = 0
+
+gUnitTestFrameworkPkgTokenSpaceGuid
+    PcdUnitTestLogLevel                            :  FIXED   (UINT32) = 0xFFFFFFFF (4294967295)
+<======================================================================================================================>
+
+>======================================================================================================================<
+Module Summary
+Module Name:          CryptoPei
+Module Arch:          AARCH64
+Module INF Path:      CryptoBinPkg/Driver/CryptoPei.inf
+File GUID:            bdee011f-87f2-4a7f-bc5e-44b6b61fef01
+Size:                 0x73E40 (463.56K)
+SHA1 HASH:            de71169429800ebd940b22acf0aa3db09e253083 *CryptoPei.efi
+Build Time Stamp:     1970-01-01 00:00:00
+Module Build Time:    18369ms
+Driver Type:          0x6 (PEIM)
+========================================================================================================================
+>----------------------------------------------------------------------------------------------------------------------<
+PCD
+------------------------------------------------------------------------------------------------------------------------
+gEfiCryptoPkgTokenSpaceGuid
+    PcdCryptoServiceAeadAesGcmDecrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAeadAesGcmEncrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcDecrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcEncrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesGetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesInit                        :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceAsn1GetTag                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceAuthenticodeVerify             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceBigNumAdd                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumAddMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBits                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBytes                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCmp                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumConstTime                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumContextFree              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCopy                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumDiv                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumExpMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFree                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFromBin                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInit                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInverseMod               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsOdd                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsWord                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMod                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMulMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumNewContext               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumRShift                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSetUint                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSqrMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSub                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumToBin                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhComputeKey                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhFree                         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateParameter            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhNew                          :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhSetParameter                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDhComputeKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDsaSign                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceEcDsaVerify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceEcFree                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPrivateKeyFromPem         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPubKey                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceEcGetPublicKeyFromX509         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGroupFree                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetCurve                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetOrder                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcNewByNid                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointAdd                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointDeInit                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointEqual                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointGetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInvert                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsAtInfinity            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsOnCurve               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointMul                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetCompressedCoordinates   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceHmacSha256All                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Duplicate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Final                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Free                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256New                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256SetKey               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Update               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceHmacSha384All                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Duplicate            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Final                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Free                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384New                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384SetKey               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Update               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceImageTimestampVerify           :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceParallelHash256HashAll         :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs1v2Decrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs1v2Encrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs5HashPassword              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7Encrypt                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7FreeSigners               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7GetAttachedContent        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7GetCertificatesList       :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs7GetSigners                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7Sign                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs7Verify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRandomBytes                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRandomSeed                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaCheckKey                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaGenerateKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetKey                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetPrivateKeyFromPem        :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaGetPublicKeyFromX509        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaOaepDecrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaOaepEncrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaPkcs1Sign                   :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaPkcs1Verify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaPssSign                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaPssVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaSetKey                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Duplicate                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Final                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1GetContextSize             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSha1HashAll                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceSha1Init                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Update                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSm3Duplicate                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Final                       :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3GetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3HashAll                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Init                        :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Update                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceTlsCloseNotify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtrlTrafficIn               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtrlTrafficOut              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtxFree                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtxNew                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsDoHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetClientRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCurrentCipher            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCurrentCompressionId     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetExportKey                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetKeyMaterial              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetServerRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsHandleAlert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsInHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsInitialize                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsRead                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCipherList               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCompressionMethod        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetEcCurve                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPrivateKeyEx         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetSignatureAlgoList        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVerifyHost               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsShutdown                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsWrite                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceVerifyEKUsInPkcs7Signature     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificate       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificateStack   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificateStackV   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509FormatDateTime             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509Free                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetCertFromCertChain       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetCommonName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtendedBasicConstraints   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtendedKeyUsage        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtensionData           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetIssuerName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetKeyUsage                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetOrganizationName        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSerialNumber            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSignatureAlgorithm      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSubjectName             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetTBSCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetValidity                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetVersion                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509StackFree                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509VerifyCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509VerifyCertChain            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+gEfiMdePkgTokenSpaceGuid
+    PcdControlFlowEnforcementPropertyMask          :  FIXED   (UINT32) = 0x0 (0)
+    PcdDebugClearMemoryValue                       :  FIXED    (UINT8) = 0xAF (175)
+    PcdDebugPrintErrorLevel                        :  FIXED   (UINT32) = 0x80000000 (2147483648)
+ *M PcdDebugPropertyMask                           :  FIXED    (UINT8) = 0x0f (15)
+                                                           DEC DEFAULT = 0x0 (0)
+    PcdFixedDebugPrintErrorLevel                   :  FIXED   (UINT32) = 0xFFFFFFFF (4294967295)
+    PcdMaximumAsciiStringLength                    :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumLinkedListLength                     :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumUnicodeStringLength                  :  FIXED   (UINT32) = 0xF4240 (1000000)
+ *M PcdReportStatusCodePropertyMask                :  FIXED    (UINT8) = 0x06 (6)
+                                                           DEC DEFAULT = 0x0 (0)
+    PcdSpeculationBarrierType                      :  FIXED    (UINT8) = 0x01 (1)
+    PcdSpinLockTimeout                             :  FIXED   (UINT32) = 0x989680 (10000000)
+    PcdVerifyNodeInList                            :   FLAG  (BOOLEAN) = 0
+gUnitTestFrameworkPkgTokenSpaceGuid
+    PcdUnitTestLogLevel                            :  FIXED   (UINT32) = 0xFFFFFFFF (4294967295)
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Library
+------------------------------------------------------------------------------------------------------------------------
+/__w/1/s/MU_BASECORE/MdeModulePkg/Library/OemHookStatusCodeLibNull/OemHookStatusCodeLibNull.inf
+{OemHookStatusCodeLib:  Time = 74ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseDebugPrintErrorLevelLib/BaseDebugPrintErrorLevelLib.inf
+{DebugPrintErrorLevelLib:  Time = 41ms}
+/__w/1/s/MU_BASECORE/MdeModulePkg/Library/PeiReportStatusCodeLib/PeiReportStatusCodeLib.inf
+{ReportStatusCodeLib:  Time = 103ms}
+/__w/1/s/Silicon/Arm/MU_TIANO/ArmPkg/Library/ArmLib/ArmBaseLib.inf
+{ArmLib:  Time = 1026ms}
+/__w/1/s/Silicon/Arm/MU_TIANO/ArmPkg/Library/PeiServicesTablePointerLib/PeiServicesTablePointerLib.inf
+{PeiServicesTablePointerLib:  Time = 67ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/PeiHobLib/PeiHobLib.inf
+{HobLib:  Time = 113ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/PeiMemoryAllocationLib/PeiMemoryAllocationLib.inf
+{MemoryAllocationLib:  Time = 74ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BasePcdLibNull/BasePcdLibNull.inf
+{PcdLib:  Time = 76ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseMemoryLib/BaseMemoryLib.inf
+{BaseMemoryLib:  Time = 555ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseLib/BaseLib.inf
+{BaseLib:  Time = 4138ms}
+/__w/1/s/MU_BASECORE/MdeModulePkg/Library/PeiDxeDebugLibReportStatusCode/PeiDxeDebugLibReportStatusCode.inf
+{DebugLib:  Time = 99ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/PeiServicesLib/PeiServicesLib.inf
+{PeiServicesLib:  Time = 78ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseTimerLibNullTemplate/BaseTimerLibNullTemplate.inf
+{TimerLib:  Time = 44ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/FltUsedLib/FltUsedLib.inf
+{FltUsedLib:  Time = 41ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/PeiRngLib/PeiRngLib.inf
+{RngLib:  Depex = gEfiRngPpiGuid  Time = 84ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BasePrintLib/BasePrintLib.inf
+{PrintLib:  Time = 143ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseSynchronizationLib/BaseSynchronizationLib.inf
+{SynchronizationLib:  Time = 289ms}
+/__w/1/s/OpensslPkg/Library/IntrinsicLib/IntrinsicLib.inf
+{IntrinsicLib:  Time = 49ms}
+/__w/1/s/OpensslPkg/Library/OpensslLib/OpensslLib.inf
+{OpensslLib:  C = OpensslLibConstructor Time = 50982ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestResultReportLib/UnitTestResultReportLibDebugLib.inf
+{UnitTestResultReportLib:  Time = 158ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestPersistenceLibNull/UnitTestPersistenceLibNull.inf
+{UnitTestPersistenceLib:  Time = 74ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/StackCheckLibNull/StackCheckLibNull.inf
+{StackCheckLib:  Time = 92ms}
+/__w/1/s/OpensslPkg/Library/BaseCryptLib/PeiCryptLib.inf
+{BaseCryptLib:  Time = 2273ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestLib/UnitTestLib.inf
+{UnitTestLib:  Time = 337ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/PeimEntryPoint/PeimEntryPoint.inf
+{PeimEntryPoint:  Time = 58ms}
+/__w/1/s/MU_BASECORE/CryptoPkg/Library/TlsLibNull/TlsLibNull.inf
+{TlsLib:  Time = 142ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/CompilerIntrinsicsLib/CompilerIntrinsicsLib.inf
+{CompilerIntrinsicsLib:  Time = 579ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestDebugAssertLib/UnitTestDebugAssertLib.inf
+{NULL:  Time = 217ms}
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Final Dependency Expression (DEPEX) Instructions
+  PUSH gEfiRngPpiGuid
+  END
+------------------------------------------------------------------------------------------------------------------------
+Dependency Expression (DEPEX) from INF
+(TRUE) AND (gEfiRngPpiGuid)
+------------------------------------------------------------------------------------------------------------------------
+From Module INF:  TRUE
+From Library INF: (gEfiRngPpiGuid)
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Build Flags
+Tool Chain Tag: GCC5
+------------------------------------------------------------------------------------------------------------------------
+CC_FLAGS =  $(PLATFORM_FLAGS) -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds
+-include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections
+-DSTRING_ARRAY_NAME=$(BASE_NAME)Strings -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-
+bounds -include AutoGen.h -fno-common -fstack-protector -mlittle-endian -fno-short-enums -fverbose-asm -funsigned-char
+-ffunction-sections -fdata-sections -Wno-address -fno-asynchronous-unwind-tables -fno-unwind-tables -fno-pic -fno-pie
+-ffixed-x18 -mstack-protector-guard=global -mcmodel=small -flto -Wno-unused-but-set-variable -Wno-unused-const-variable
+-D DISABLE_NEW_DEPRECATED_INTERFACES -D DISABLE_NEW_DEPRECATED_INTERFACES -D EDKII_UNIT_TEST_FRAMEWORK_ENABLED -mbranch-
+protection=standard
+------------------------------------------------------------------------------------------------------------------------
+SLINK_FLAGS =
+------------------------------------------------------------------------------------------------------------------------
+DLINK_FLAGS =  -Wl,--emit-relocs -nostdlib -Wl,--gc-sections -u $(IMAGE_ENTRY_POINT)
+-Wl,-e,$(IMAGE_ENTRY_POINT),-Map,$(DEST_DIR_DEBUG)/$(BASE_NAME).map -Wl,--fatal-warnings -Wl,-z,noexecstack -z common-
+page-size=0x20 -z common-page-size=0x1000 -flto -Os -L/__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto -llto-aarch64
+-Wl,-plugin-opt=-pass-through=-llto-aarch64 -Wno-lto-type-mismatch -z common-page-size=0x1000
+<---------------------------------------------------------------------------------------------------------------------->
+<======================================================================================================================>
+
+>======================================================================================================================<
+Module Summary
+Module Name:          CryptoDxe
+Module Arch:          AARCH64
+Module INF Path:      CryptoBinPkg/Driver/CryptoDxe.inf
+File GUID:            bdee011f-87f2-4a7f-bc5e-44b6b61fef02
+Size:                 0xDC000 (880.00K)
+SHA1 HASH:            9856035d40634ac9519327d40a74c7a72563ff4b *CryptoDxe.efi
+Build Time Stamp:     1970-01-01 00:00:00
+Module Build Time:    36435ms
+Driver Type:          0x7 (DRIVER)
+PI Spec Version:      0x0001000A
+========================================================================================================================
+>----------------------------------------------------------------------------------------------------------------------<
+PCD
+------------------------------------------------------------------------------------------------------------------------
+gEfiCryptoPkgTokenSpaceGuid
+    PcdCryptoServiceAeadAesGcmDecrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAeadAesGcmEncrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcDecrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcEncrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesGetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesInit                        :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceAsn1GetTag                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceAuthenticodeVerify             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceBigNumAdd                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumAddMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBits                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBytes                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCmp                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumConstTime                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumContextFree              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCopy                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumDiv                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumExpMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFree                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFromBin                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInit                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInverseMod               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsOdd                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsWord                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMod                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMulMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumNewContext               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumRShift                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSetUint                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSqrMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSub                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumToBin                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhComputeKey                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhFree                         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateParameter            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhNew                          :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhSetParameter                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDhComputeKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDsaSign                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceEcDsaVerify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceEcFree                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPrivateKeyFromPem         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPubKey                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceEcGetPublicKeyFromX509         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGroupFree                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetCurve                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetOrder                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcNewByNid                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointAdd                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointDeInit                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointEqual                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointGetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInvert                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsAtInfinity            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsOnCurve               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointMul                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetCompressedCoordinates   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceHmacSha256All                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Duplicate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Final                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Free                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256New                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256SetKey               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Update               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceHmacSha384All                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Duplicate            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Final                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Free                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384New                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384SetKey               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Update               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceImageTimestampVerify           :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceParallelHash256HashAll         :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs1v2Decrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs1v2Encrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs5HashPassword              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7Encrypt                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7FreeSigners               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7GetAttachedContent        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7GetCertificatesList       :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs7GetSigners                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7Sign                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs7Verify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRandomBytes                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRandomSeed                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaCheckKey                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaGenerateKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetKey                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetPrivateKeyFromPem        :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaGetPublicKeyFromX509        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaOaepDecrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaOaepEncrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaPkcs1Sign                   :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaPkcs1Verify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaPssSign                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaPssVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaSetKey                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Duplicate                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Final                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1GetContextSize             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSha1HashAll                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceSha1Init                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Update                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSm3Duplicate                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Final                       :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3GetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3HashAll                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Init                        :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Update                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceTlsCloseNotify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtrlTrafficIn               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtrlTrafficOut              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtxFree                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtxNew                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsDoHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetClientRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCurrentCipher            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCurrentCompressionId     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetExportKey                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetKeyMaterial              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetServerRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsHandleAlert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsInHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsInitialize                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsRead                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCipherList               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCompressionMethod        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetEcCurve                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPrivateKeyEx         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetSignatureAlgoList        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVerifyHost               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsShutdown                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsWrite                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceVerifyEKUsInPkcs7Signature     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificate       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificateStack   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificateStackV   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509FormatDateTime             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509Free                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetCertFromCertChain       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetCommonName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtendedBasicConstraints   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtendedKeyUsage        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtensionData           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetIssuerName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetKeyUsage                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetOrganizationName        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSerialNumber            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSignatureAlgorithm      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSubjectName             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetTBSCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetValidity                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetVersion                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509StackFree                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509VerifyCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509VerifyCertChain            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+gEfiMdePkgTokenSpaceGuid
+    PcdControlFlowEnforcementPropertyMask          :  FIXED   (UINT32) = 0x0 (0)
+    PcdDebugClearMemoryValue                       :  FIXED    (UINT8) = 0xAF (175)
+    PcdDebugPrintErrorLevel                        :  FIXED   (UINT32) = 0x80000000 (2147483648)
+ *M PcdDebugPropertyMask                           :  FIXED    (UINT8) = 0x0f (15)
+                                                           DEC DEFAULT = 0x0 (0)
+    PcdEnforceSecureRngAlgorithms                  :  FIXED  (BOOLEAN) = 1
+    PcdFixedDebugPrintErrorLevel                   :  FIXED   (UINT32) = 0xFFFFFFFF (4294967295)
+    PcdMaximumAsciiStringLength                    :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumLinkedListLength                     :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumUnicodeStringLength                  :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdSpeculationBarrierType                      :  FIXED    (UINT8) = 0x01 (1)
+    PcdSpinLockTimeout                             :  FIXED   (UINT32) = 0x989680 (10000000)
+    PcdVerifyNodeInList                            :   FLAG  (BOOLEAN) = 0
+gUnitTestFrameworkPkgTokenSpaceGuid
+    PcdUnitTestLogLevel                            :  FIXED   (UINT32) = 0xFFFFFFFF (4294967295)
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Library
+------------------------------------------------------------------------------------------------------------------------
+/__w/1/s/MU_BASECORE/MdePkg/Library/BasePcdLibNull/BasePcdLibNull.inf
+{PcdLib:  Time = 76ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseMemoryLib/BaseMemoryLib.inf
+{BaseMemoryLib:  Time = 555ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseLib/BaseLib.inf
+{BaseLib:  Time = 4138ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseDebugPrintErrorLevelLib/BaseDebugPrintErrorLevelLib.inf
+{DebugPrintErrorLevelLib:  Time = 41ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BasePrintLib/BasePrintLib.inf
+{PrintLib:  Time = 143ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiDebugLibDebugPortProtocol/UefiDebugLibDebugPortProtocol.inf
+{DebugLib:  C = DxeDebugLibConstructor D = DxeDebugLibDestructor Time = 166ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiBootServicesTableLib/UefiBootServicesTableLib.inf
+{UefiBootServicesTableLib:  C = UefiBootServicesTableLibConstructor Time = 75ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiMemoryAllocationLib/UefiMemoryAllocationLib.inf
+{MemoryAllocationLib:  Time = 92ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseTimerLibNullTemplate/BaseTimerLibNullTemplate.inf
+{TimerLib:  Time = 44ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/DxeRngLib/DxeRngLib.inf
+{RngLib:  C = DxeRngLibConstructor Depex = gEfiRngProtocolGuid  Time = 98ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/FltUsedLib/FltUsedLib.inf
+{FltUsedLib:  Time = 41ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseSynchronizationLib/BaseSynchronizationLib.inf
+{SynchronizationLib:  Time = 289ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiRuntimeServicesTableLib/UefiRuntimeServicesTableLib.inf
+{UefiRuntimeServicesTableLib:  C = UefiRuntimeServicesTableLibConstructor Time = 81ms}
+/__w/1/s/OpensslPkg/Library/OpensslLib/OpensslLibFull.inf
+{OpensslLib:  C = OpensslLibConstructor Time = 57881ms}
+/__w/1/s/OpensslPkg/Library/IntrinsicLib/IntrinsicLib.inf
+{IntrinsicLib:  Time = 49ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestResultReportLib/UnitTestResultReportLibDebugLib.inf
+{UnitTestResultReportLib:  Time = 158ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestPersistenceLibNull/UnitTestPersistenceLibNull.inf
+{UnitTestPersistenceLib:  Time = 74ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/StackCheckLibNull/StackCheckLibNull.inf
+{StackCheckLib:  Time = 92ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseSafeIntLib/BaseSafeIntLib.inf
+{SafeIntLib:  Time = 157ms}
+/__w/1/s/OpensslPkg/Library/BaseCryptLib/BaseCryptLib.inf
+{BaseCryptLib:  Time = 3947ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestLib/UnitTestLib.inf
+{UnitTestLib:  Time = 337ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiDriverEntryPoint/UefiDriverEntryPoint.inf
+{UefiDriverEntryPoint:  Time = 86ms}
+/__w/1/s/OpensslPkg/Library/TlsLib/TlsLib.inf
+{TlsLib:  Time = 693ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestDebugAssertLib/UnitTestDebugAssertLib.inf
+{NULL:  Time = 217ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/CompilerIntrinsicsLib/CompilerIntrinsicsLib.inf
+{CompilerIntrinsicsLib:  Time = 579ms}
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Final Dependency Expression (DEPEX) Instructions
+  PUSH gEfiRngProtocolGuid
+  END
+------------------------------------------------------------------------------------------------------------------------
+Dependency Expression (DEPEX) from INF
+(TRUE) AND (gEfiRngProtocolGuid)
+------------------------------------------------------------------------------------------------------------------------
+From Module INF:  TRUE
+From Library INF: (gEfiRngProtocolGuid)
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Build Flags
+Tool Chain Tag: GCC5
+------------------------------------------------------------------------------------------------------------------------
+CC_FLAGS =  $(PLATFORM_FLAGS) -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds
+-include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections
+-DSTRING_ARRAY_NAME=$(BASE_NAME)Strings -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-
+bounds -include AutoGen.h -fno-common -fstack-protector -mlittle-endian -fno-short-enums -fverbose-asm -funsigned-char
+-ffunction-sections -fdata-sections -Wno-address -fno-asynchronous-unwind-tables -fno-unwind-tables -fno-pic -fno-pie
+-ffixed-x18 -mstack-protector-guard=global -mcmodel=small -flto -Wno-unused-but-set-variable -Wno-unused-const-variable
+-D DISABLE_NEW_DEPRECATED_INTERFACES -D DISABLE_NEW_DEPRECATED_INTERFACES -D EDKII_UNIT_TEST_FRAMEWORK_ENABLED -mbranch-
+protection=standard
+------------------------------------------------------------------------------------------------------------------------
+SLINK_FLAGS =
+------------------------------------------------------------------------------------------------------------------------
+DLINK_FLAGS =  -Wl,--emit-relocs -nostdlib -Wl,--gc-sections -u $(IMAGE_ENTRY_POINT)
+-Wl,-e,$(IMAGE_ENTRY_POINT),-Map,$(DEST_DIR_DEBUG)/$(BASE_NAME).map -Wl,--fatal-warnings -Wl,-z,noexecstack -z common-
+page-size=0x20 -z common-page-size=0x1000 -flto -Os -L/__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto -llto-aarch64
+-Wl,-plugin-opt=-pass-through=-llto-aarch64 -Wno-lto-type-mismatch -z common-page-size=0x1000
+<---------------------------------------------------------------------------------------------------------------------->
+<======================================================================================================================>
+
+>======================================================================================================================<
+Module Summary
+Module Name:          CryptoRuntimeDxe
+Module Arch:          AARCH64
+Module INF Path:      CryptoBinPkg/Driver/CryptoRuntimeDxe.inf
+File GUID:            bdee011f-87f2-4a7f-bc5e-44b6b61fef05
+Size:                 0xAE000 (696.00K)
+SHA1 HASH:            f9f20257a61d2af5a8c97476cc19e5c997501504 *CryptoRuntimeDxe.efi
+Build Time Stamp:     1970-01-01 00:00:00
+Module Build Time:    29494ms
+Driver Type:          0x7 (DRIVER)
+========================================================================================================================
+>----------------------------------------------------------------------------------------------------------------------<
+PCD
+------------------------------------------------------------------------------------------------------------------------
+gEfiCryptoPkgTokenSpaceGuid
+    PcdCryptoServiceAeadAesGcmDecrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAeadAesGcmEncrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcDecrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcEncrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesGetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesInit                        :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceAsn1GetTag                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceAuthenticodeVerify             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceBigNumAdd                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumAddMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBits                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBytes                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCmp                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumConstTime                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumContextFree              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCopy                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumDiv                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumExpMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFree                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFromBin                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInit                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInverseMod               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsOdd                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsWord                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMod                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMulMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumNewContext               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumRShift                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSetUint                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSqrMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSub                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumToBin                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhComputeKey                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhFree                         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateParameter            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhNew                          :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhSetParameter                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDhComputeKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDsaSign                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceEcDsaVerify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceEcFree                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPrivateKeyFromPem         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPubKey                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceEcGetPublicKeyFromX509         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGroupFree                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetCurve                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetOrder                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcNewByNid                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointAdd                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointDeInit                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointEqual                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointGetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInvert                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsAtInfinity            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsOnCurve               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointMul                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetCompressedCoordinates   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceHmacSha256All                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Duplicate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Final                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Free                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256New                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256SetKey               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Update               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceHmacSha384All                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Duplicate            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Final                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Free                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384New                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384SetKey               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Update               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceImageTimestampVerify           :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceParallelHash256HashAll         :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs1v2Encrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs5HashPassword              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7Encrypt                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7FreeSigners               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7GetAttachedContent        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7GetCertificatesList       :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs7GetSigners                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7Sign                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs7Verify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRandomBytes                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRandomSeed                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaCheckKey                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaGenerateKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetKey                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetPrivateKeyFromPem        :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaGetPublicKeyFromX509        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaPkcs1Sign                   :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaPkcs1Verify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaPssSign                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaPssVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaSetKey                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Duplicate                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Final                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1GetContextSize             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSha1HashAll                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceSha1Init                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Update                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSm3Duplicate                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Final                       :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3GetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3HashAll                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Init                        :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Update                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceTlsCloseNotify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtrlTrafficIn               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtrlTrafficOut              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtxFree                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtxNew                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsDoHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetClientRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCurrentCipher            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCurrentCompressionId     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetExportKey                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetKeyMaterial              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetServerRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsHandleAlert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsInHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsInitialize                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsRead                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCipherList               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCompressionMethod        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetEcCurve                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPrivateKeyEx         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetSignatureAlgoList        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVerifyHost               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsShutdown                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsWrite                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceVerifyEKUsInPkcs7Signature     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificate       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificateStack   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificateStackV   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509FormatDateTime             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509Free                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetCertFromCertChain       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetCommonName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtendedBasicConstraints   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtendedKeyUsage        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtensionData           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetIssuerName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetKeyUsage                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetOrganizationName        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSerialNumber            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSignatureAlgorithm      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSubjectName             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetTBSCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetValidity                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetVersion                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509StackFree                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509VerifyCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509VerifyCertChain            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+gEfiMdePkgTokenSpaceGuid
+    PcdControlFlowEnforcementPropertyMask          :  FIXED   (UINT32) = 0x0 (0)
+    PcdEnforceSecureRngAlgorithms                  :  FIXED  (BOOLEAN) = 1
+    PcdMaximumAsciiStringLength                    :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumLinkedListLength                     :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumUnicodeStringLength                  :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdSpeculationBarrierType                      :  FIXED    (UINT8) = 0x01 (1)
+    PcdVerifyNodeInList                            :   FLAG  (BOOLEAN) = 0
+gUnitTestFrameworkPkgTokenSpaceGuid
+    PcdUnitTestLogLevel                            :  FIXED   (UINT32) = 0xFFFFFFFF (4294967295)
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Library
+------------------------------------------------------------------------------------------------------------------------
+/__w/1/s/MU_BASECORE/MdePkg/Library/BasePcdLibNull/BasePcdLibNull.inf
+{PcdLib:  Time = 76ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseMemoryLib/BaseMemoryLib.inf
+{BaseMemoryLib:  Time = 555ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseLib/BaseLib.inf
+{BaseLib:  Time = 4138ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseDebugLibNull/BaseDebugLibNull.inf
+{DebugLib:  Time = 46ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiBootServicesTableLib/UefiBootServicesTableLib.inf
+{UefiBootServicesTableLib:  C = UefiBootServicesTableLibConstructor Time = 75ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiMemoryAllocationLib/UefiMemoryAllocationLib.inf
+{MemoryAllocationLib:  Time = 92ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiRuntimeServicesTableLib/UefiRuntimeServicesTableLib.inf
+{UefiRuntimeServicesTableLib:  C = UefiRuntimeServicesTableLibConstructor Time = 81ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/DxeRngLib/DxeRngLib.inf
+{RngLib:  C = DxeRngLibConstructor Depex = gEfiRngProtocolGuid  Time = 98ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BasePrintLib/BasePrintLib.inf
+{PrintLib:  Time = 143ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/FltUsedLib/FltUsedLib.inf
+{FltUsedLib:  Time = 41ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiRuntimeLib/UefiRuntimeLib.inf
+{UefiRuntimeLib:  C = RuntimeDriverLibConstruct D = RuntimeDriverLibDeconstruct Time = 97ms}
+/__w/1/s/OpensslPkg/Library/OpensslLib/OpensslLib.inf
+{OpensslLib:  C = OpensslLibConstructor Time = 50982ms}
+/__w/1/s/OpensslPkg/Library/IntrinsicLib/IntrinsicLib.inf
+{IntrinsicLib:  Time = 49ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestResultReportLib/UnitTestResultReportLibDebugLib.inf
+{UnitTestResultReportLib:  Time = 158ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestPersistenceLibNull/UnitTestPersistenceLibNull.inf
+{UnitTestPersistenceLib:  Time = 74ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/StackCheckLibNull/StackCheckLibNull.inf
+{StackCheckLib:  Time = 92ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseSafeIntLib/BaseSafeIntLib.inf
+{SafeIntLib:  Time = 157ms}
+/__w/1/s/OpensslPkg/Library/BaseCryptLib/RuntimeCryptLib.inf
+{BaseCryptLib:  C = RuntimeCryptLibConstructor Time = 4529ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestLib/UnitTestLib.inf
+{UnitTestLib:  Time = 337ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/UefiDriverEntryPoint/UefiDriverEntryPoint.inf
+{UefiDriverEntryPoint:  Time = 86ms}
+/__w/1/s/OpensslPkg/Library/TlsLib/TlsLib.inf
+{TlsLib:  Time = 693ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/CompilerIntrinsicsLib/CompilerIntrinsicsLib.inf
+{CompilerIntrinsicsLib:  Time = 579ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestDebugAssertLib/UnitTestDebugAssertLib.inf
+{NULL:  Time = 217ms}
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Final Dependency Expression (DEPEX) Instructions
+  PUSH gEfiRngProtocolGuid
+  END
+------------------------------------------------------------------------------------------------------------------------
+Dependency Expression (DEPEX) from INF
+(TRUE) AND (gEfiRngProtocolGuid)
+------------------------------------------------------------------------------------------------------------------------
+From Module INF:  TRUE
+From Library INF: (gEfiRngProtocolGuid)
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Build Flags
+Tool Chain Tag: GCC5
+------------------------------------------------------------------------------------------------------------------------
+CC_FLAGS =  $(PLATFORM_FLAGS) -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds
+-include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections
+-DSTRING_ARRAY_NAME=$(BASE_NAME)Strings -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-
+bounds -include AutoGen.h -fno-common -fstack-protector -mlittle-endian -fno-short-enums -fverbose-asm -funsigned-char
+-ffunction-sections -fdata-sections -Wno-address -fno-asynchronous-unwind-tables -fno-unwind-tables -fno-pic -fno-pie
+-ffixed-x18 -mstack-protector-guard=global -mcmodel=small -flto -Wno-unused-but-set-variable -Wno-unused-const-variable
+-D DISABLE_NEW_DEPRECATED_INTERFACES -D DISABLE_NEW_DEPRECATED_INTERFACES -D EDKII_UNIT_TEST_FRAMEWORK_ENABLED -mbranch-
+protection=standard
+------------------------------------------------------------------------------------------------------------------------
+SLINK_FLAGS =
+------------------------------------------------------------------------------------------------------------------------
+DLINK_FLAGS =  -Wl,--emit-relocs -nostdlib -Wl,--gc-sections -u $(IMAGE_ENTRY_POINT)
+-Wl,-e,$(IMAGE_ENTRY_POINT),-Map,$(DEST_DIR_DEBUG)/$(BASE_NAME).map -Wl,--fatal-warnings -Wl,-z,noexecstack -z common-
+page-size=0x20 -z common-page-size=0x1000 -flto -Os -L/__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto -llto-aarch64
+-Wl,-plugin-opt=-pass-through=-llto-aarch64 -Wno-lto-type-mismatch
+<---------------------------------------------------------------------------------------------------------------------->
+<======================================================================================================================>
+
+>======================================================================================================================<
+Module Summary
+Module Name:          CryptoStandaloneMm
+Module Arch:          AARCH64
+Module INF Path:      CryptoBinPkg/Driver/CryptoStandaloneMm.inf
+File GUID:            bdee011f-87f2-4a7f-bc5e-44b6b61fef06
+Size:                 0x77000 (476.00K)
+SHA1 HASH:            f36f92c7e1a8e1fa75c88db02ca51481d912fc23 *CryptoStandaloneMm.efi
+Build Time Stamp:     1970-01-01 00:00:00
+Module Build Time:    18555ms
+Driver Type:          0xE (MM_STANDALONE)
+PI Spec Version:      0x00010032
+========================================================================================================================
+>----------------------------------------------------------------------------------------------------------------------<
+PCD
+------------------------------------------------------------------------------------------------------------------------
+gEfiCryptoPkgTokenSpaceGuid
+    PcdCryptoServiceAeadAesGcmDecrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAeadAesGcmEncrypt              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcDecrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesCbcEncrypt                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesGetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceAesInit                        :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceAsn1GetTag                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceAuthenticodeVerify             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceBigNumAdd                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumAddMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBits                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumBytes                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCmp                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumConstTime                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumContextFree              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumCopy                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumDiv                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumExpMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFree                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumFromBin                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInit                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumInverseMod               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsOdd                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumIsWord                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMod                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumMulMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumNewContext               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumRShift                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSetUint                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSqrMod                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumSub                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceBigNumToBin                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhComputeKey                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhFree                         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhGenerateParameter            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhNew                          :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceDhSetParameter                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDhComputeKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcDsaSign                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceEcDsaVerify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceEcFree                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGenerateKey                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPrivateKeyFromPem         :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGetPubKey                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceEcGetPublicKeyFromX509         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceEcGroupFree                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetCurve                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupGetOrder                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcGroupInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcNewByNid                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointAdd                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointDeInit                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointEqual                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointGetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInit                    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointInvert                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsAtInfinity            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointIsOnCurve               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointMul                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetAffineCoordinates    :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceEcPointSetCompressedCoordinates   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha256ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Expand               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384Extract              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHkdfSha384ExtractAndExpand     :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceHmacSha256All                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Duplicate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Final                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Free                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256New                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256SetKey               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceHmacSha256Update               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceHmacSha384All                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Duplicate            :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Final                :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Free                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384New                  :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384SetKey               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceHmacSha384Update               :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceImageTimestampVerify           :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceParallelHash256HashAll         :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs1v2Decrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs1v2Encrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs5HashPassword              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7Encrypt                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7FreeSigners               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServicePkcs7GetAttachedContent        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7GetCertificatesList       :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs7GetSigners                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServicePkcs7Sign                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServicePkcs7Verify                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRandomBytes                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRandomSeed                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaCheckKey                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaGenerateKey                 :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetKey                      :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceRsaGetPrivateKeyFromPem        :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaGetPublicKeyFromX509        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaOaepDecrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaOaepEncrypt                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceRsaPkcs1Sign                   :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceRsaPkcs1Verify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaPssSign                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaPssVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceRsaSetKey                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Duplicate                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Final                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1GetContextSize             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSha1HashAll                    :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceSha1Init                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha1Update                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha256Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha384Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Duplicate                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Final                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512GetContextSize           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512HashAll                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Init                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceSha512Update                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+    PcdCryptoServiceSm3Duplicate                   :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Final                       :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3GetContextSize              :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3HashAll                     :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Init                        :  FIXED  (BOOLEAN) = 0
+    PcdCryptoServiceSm3Update                      :  FIXED  (BOOLEAN) = 0
+ *M PcdCryptoServiceTlsCloseNotify                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtrlTrafficIn               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtrlTrafficOut              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtxFree                     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsCtxNew                      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsDoHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsFree                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetClientRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCurrentCipher            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetCurrentCompressionId     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetExportKey                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetKeyMaterial              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetServerRandom             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsGetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsHandleAlert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsInHandshake                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsInitialize                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsNew                         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsRead                        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCaCertificate            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCertRevocationList       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCipherList               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetCompressionMethod        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetConnectionEnd            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetEcCurve                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPrivateKey           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPrivateKeyEx         :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetHostPublicCert           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetSessionId                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetSignatureAlgoList        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVerify                   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVerifyHost               :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsSetVersion                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsShutdown                    :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceTlsWrite                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceVerifyEKUsInPkcs7Signature     :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificate       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificateStack   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509ConstructCertificateStackV   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509FormatDateTime             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509Free                       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetCertFromCertChain       :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetCommonName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtendedBasicConstraints   :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtendedKeyUsage        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetExtensionData           :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetIssuerName              :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetKeyUsage                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetOrganizationName        :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSerialNumber            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSignatureAlgorithm      :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetSubjectName             :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetTBSCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetValidity                :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509GetVersion                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509StackFree                  :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509VerifyCert                 :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+ *M PcdCryptoServiceX509VerifyCertChain            :  FIXED  (BOOLEAN) = 1
+                                                           DEC DEFAULT = 0
+gEfiMdePkgTokenSpaceGuid
+    PcdControlFlowEnforcementPropertyMask          :  FIXED   (UINT32) = 0x0 (0)
+    PcdMaximumAsciiStringLength                    :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumLinkedListLength                     :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdMaximumUnicodeStringLength                  :  FIXED   (UINT32) = 0xF4240 (1000000)
+    PcdSpeculationBarrierType                      :  FIXED    (UINT8) = 0x01 (1)
+    PcdSpinLockTimeout                             :  FIXED   (UINT32) = 0x989680 (10000000)
+    PcdVerifyNodeInList                            :   FLAG  (BOOLEAN) = 0
+gUnitTestFrameworkPkgTokenSpaceGuid
+    PcdUnitTestLogLevel                            :  FIXED   (UINT32) = 0xFFFFFFFF (4294967295)
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Library
+------------------------------------------------------------------------------------------------------------------------
+/__w/1/s/MU_BASECORE/MdePkg/Library/BasePcdLibNull/BasePcdLibNull.inf
+{PcdLib:  Time = 76ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseMemoryLib/BaseMemoryLib.inf
+{BaseMemoryLib:  Time = 555ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseLib/BaseLib.inf
+{BaseLib:  Time = 4138ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseDebugLibNull/BaseDebugLibNull.inf
+{DebugLib:  Time = 46ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseTimerLibNullTemplate/BaseTimerLibNullTemplate.inf
+{TimerLib:  Time = 44ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/FltUsedLib/FltUsedLib.inf
+{FltUsedLib:  Time = 41ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseRngLibTimerLib/BaseRngLibTimerLib.inf
+{RngLib:  C = BaseRngLibTimerConstructor Time = 51ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BasePrintLib/BasePrintLib.inf
+{PrintLib:  Time = 143ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/StandaloneMmServicesTableLib/StandaloneMmServicesTableLib.inf
+{MmServicesTableLib:  C = StandaloneMmServicesTableLibConstructor Time = 72ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/BaseSynchronizationLib/BaseSynchronizationLib.inf
+{SynchronizationLib:  Time = 289ms}
+/__w/1/s/OpensslPkg/Library/IntrinsicLib/IntrinsicLib.inf
+{IntrinsicLib:  Time = 49ms}
+/__w/1/s/OpensslPkg/Library/OpensslLib/OpensslLib.inf
+{OpensslLib:  C = OpensslLibConstructor Time = 50982ms}
+/__w/1/s/MU_BASECORE/StandaloneMmPkg/Library/StandaloneMmMemoryAllocationLib/StandaloneMmMemoryAllocationLib.inf
+{MemoryAllocationLib:  Time = 97ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestResultReportLib/UnitTestResultReportLibDebugLib.inf
+{UnitTestResultReportLib:  Time = 158ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestPersistenceLibNull/UnitTestPersistenceLibNull.inf
+{UnitTestPersistenceLib:  Time = 74ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/StackCheckLibNull/StackCheckLibNull.inf
+{StackCheckLib:  Time = 92ms}
+/__w/1/s/OpensslPkg/Library/BaseCryptLib/SmmCryptLib.inf
+{BaseCryptLib:  Time = 3493ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestLib/UnitTestLib.inf
+{UnitTestLib:  Time = 337ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/StandaloneMmDriverEntryPoint/StandaloneMmDriverEntryPoint.inf
+{StandaloneMmDriverEntryPoint:  Time = 87ms}
+/__w/1/s/MU_BASECORE/CryptoPkg/Library/TlsLibNull/TlsLibNull.inf
+{TlsLib:  Time = 142ms}
+/__w/1/s/MU_BASECORE/MdePkg/Library/CompilerIntrinsicsLib/CompilerIntrinsicsLib.inf
+{CompilerIntrinsicsLib:  Time = 579ms}
+/__w/1/s/MU_BASECORE/UnitTestFrameworkPkg/Library/UnitTestDebugAssertLib/UnitTestDebugAssertLib.inf
+{NULL:  Time = 217ms}
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Final Dependency Expression (DEPEX) Instructions
+  TRUE
+  END
+------------------------------------------------------------------------------------------------------------------------
+Dependency Expression (DEPEX) from INF
+(TRUE)
+------------------------------------------------------------------------------------------------------------------------
+From Module INF:  TRUE
+From Library INF: (None)
+<---------------------------------------------------------------------------------------------------------------------->
+>----------------------------------------------------------------------------------------------------------------------<
+Build Flags
+Tool Chain Tag: GCC5
+------------------------------------------------------------------------------------------------------------------------
+CC_FLAGS =  $(PLATFORM_FLAGS) -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds
+-include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections
+-DSTRING_ARRAY_NAME=$(BASE_NAME)Strings -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-
+bounds -include AutoGen.h -fno-common -fstack-protector -mlittle-endian -fno-short-enums -fverbose-asm -funsigned-char
+-ffunction-sections -fdata-sections -Wno-address -fno-asynchronous-unwind-tables -fno-unwind-tables -fno-pic -fno-pie
+-ffixed-x18 -mstack-protector-guard=global -mcmodel=small -flto -Wno-unused-but-set-variable -Wno-unused-const-variable
+-D DISABLE_NEW_DEPRECATED_INTERFACES -D DISABLE_NEW_DEPRECATED_INTERFACES -D EDKII_UNIT_TEST_FRAMEWORK_ENABLED -mbranch-
+protection=standard -mstrict-align -march=armv8-a
+------------------------------------------------------------------------------------------------------------------------
+SLINK_FLAGS =
+------------------------------------------------------------------------------------------------------------------------
+DLINK_FLAGS =  -Wl,--emit-relocs -nostdlib -Wl,--gc-sections -u $(IMAGE_ENTRY_POINT)
+-Wl,-e,$(IMAGE_ENTRY_POINT),-Map,$(DEST_DIR_DEBUG)/$(BASE_NAME).map -Wl,--fatal-warnings -Wl,-z,noexecstack -z common-
+page-size=0x20 -z common-page-size=0x1000 -flto -Os -L/__w/1/s/MU_BASECORE/BaseTools/Bin/GccLto -llto-aarch64
+-Wl,-plugin-opt=-pass-through=-llto-aarch64 -Wno-lto-type-mismatch -z common-page-size=0x1000
+<---------------------------------------------------------------------------------------------------------------------->
+<======================================================================================================================>
+

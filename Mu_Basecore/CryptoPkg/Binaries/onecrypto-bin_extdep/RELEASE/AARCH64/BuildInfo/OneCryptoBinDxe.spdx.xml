@@ -1,0 +1,36 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "urn:uuid:9babcf36-5c5b-432b-9694-716d24c8b989",
+  "name": "NOASSERTION",
+  "files": [],
+  "creationInfo": {
+    "creators": [
+      "Tool: uSWID",
+      "Organization: The OpenSSL Project"
+    ],
+    "created": "2026-05-13T22:44:47Z"
+  },
+  "documentDescribes": [
+    "SPDXRef-A7D8A8E6-2B1C-4D5F-9E3A-1C8F6B2D4E5A",
+    "SPDXRef-e2aeed23-3824-45ad-9043-a5237e1131c2"
+  ],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-A7D8A8E6-2B1C-4D5F-9E3A-1C8F6B2D4E5A",
+      "downloadLocation": "NOASSERTION",
+      "name": "OneCrypto",
+      "versionInfo": "1.0.1",
+      "originator": "Organization: Microsoft Corporation",
+      "licenseDeclared": "BSD-2-Clause-Patent"
+    },
+    {
+      "SPDXID": "SPDXRef-e2aeed23-3824-45ad-9043-a5237e1131c2",
+      "downloadLocation": "NOASSERTION",
+      "versionInfo": "3.5.5",
+      "originator": "Organization: The OpenSSL Project",
+      "licenseDeclared": "Apache-2.0"
+    }
+  ]
+}

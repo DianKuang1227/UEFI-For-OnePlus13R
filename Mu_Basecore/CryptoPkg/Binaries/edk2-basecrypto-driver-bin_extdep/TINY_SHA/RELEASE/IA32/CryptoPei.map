@@ -1,0 +1,221 @@
+ CryptoPei
+
+ Timestamp is 6945f3b4 (Sat Dec 20 00:54:12 2025)
+
+ Preferred load address is 00000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 0000009aH .text                   CODE
+ 0001:0000009a 000035abH .text$mn                CODE
+ 0002:00000000 00000050H .data                   DATA
+ 0002:00000050 000017f0H .rdata                  DATA
+ 0002:00001840 0000009cH .bss                    DATA
+ 0002:000018dc 00000074H .rdata$voltmd           DATA
+ 0002:00001950 000000c0H .rdata$zzzdbg           DATA
+
+  Address         Publics by Value              Rva+Base       Lib:Object
+
+ 0000:00000000       ___AbsoluteZero            00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table  00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table_size 00000000     <absolute>
+ 0000:00000000       ___arm64x_native_entrypoint 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata_count 00000000     <absolute>
+ 0000:00000000       ___dynamic_value_reloc_table 00000000     <absolute>
+ 0000:00000000       ___enclave_config          00000000     <absolute>
+ 0000:00000000       ___guard_check_icall_a64n_fptr 00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_count     00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_table     00000000     <absolute>
+ 0000:00000000       ___guard_fids_count        00000000     <absolute>
+ 0000:00000000       ___guard_fids_table        00000000     <absolute>
+ 0000:00000000       ___guard_flags             00000000     <absolute>
+ 0000:00000000       ___guard_iat_count         00000000     <absolute>
+ 0000:00000000       ___guard_iat_table         00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_count     00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_table     00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat    00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map         00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map_count   00000000     <absolute>
+ 0000:00000000       ___hybrid_image_info_bitfield 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points_count 00000000     <absolute>
+ 0001:00000000       _InternalLongJump          00000240     BaseLib:LongJump.obj
+ 0001:00000040       ___report_rangecheckfailure 00000280     StackCheckLibNull:StackCheckFunctionsMsvc.obj
+ 0001:00000041       ___GSHandlerCheck          00000281     StackCheckLibNull:StackCheckFunctionsMsvc.obj
+ 0001:00000042       @__security_check_cookie@4 00000282     StackCheckLibNull:StackCheckFunctionsMsvc.obj
+ 0001:00000050       _SetJump                   00000290     BaseLib:SetJump.obj
+ 0001:0000009a       __ModuleEntryPoint         000002da f   PeimEntryPoint:PeimEntryPoint.obj
+ 0001:000000a3       _UnitTestDebugAssert       000002e3 f   UnitTestDebugAssertLib:UnitTestDebugAssertLib.obj
+ 0001:00000159       _CryptoPeiEntry            00000399 f   CryptoPei:CryptoPei.obj
+ 0001:0000029a       _CryptoServiceGetCryptoVersion 000004da f   CryptoPei:Crypto.obj
+ 0001:0000029e       _InternalSafeStringIsOverlap 000004de f   BaseLib:SafeString.obj
+ 0001:000002c7       _StrnLenS                  00000507 f   BaseLib:SafeString.obj
+ 0001:0000030a       _AsciiStrnLenS             0000054a f   BaseLib:SafeString.obj
+ 0001:00000331       _AsciiStrCpyS              00000571 f   BaseLib:SafeString.obj
+ 0001:00000405       _AsciiStrnCpyS             00000645 f   BaseLib:SafeString.obj
+ 0001:000004f0       _AsciiStrCatS              00000730 f   BaseLib:SafeString.obj
+ 0001:000005f3       _AsciiStrnCatS             00000833 f   BaseLib:SafeString.obj
+ 0001:00000743       _LongJump                  00000983 f   BaseLib:LongJump.obj
+ 0001:0000075c       _AsciiStrLen               0000099c f   BaseLib:String.obj
+ 0001:000007a7       _LShiftU64                 000009e7 f   BaseLib:LShiftU64.obj
+ 0001:000007cc       _InternalAssertJumpBuffer  00000a0c f   BaseLib:SetJump.obj
+ 0001:000007f7       _DebugPrint                00000a37 f   PeiDxeDebugLibReportStatusCode:DebugLib.obj
+ 0001:0000080d       _DebugPrintMarker          00000a4d f   PeiDxeDebugLibReportStatusCode:DebugLib.obj
+ 0001:0000099c       _PeiServicesInstallPpi     00000bdc f   PeiServicesLib:PeiServicesLib.obj
+ 0001:000009af       _Sha1GetContextSize        00000bef f   PeiCryptLib:CryptSha1.obj
+ 0001:000009b3       _Sha1Init                  00000bf3 f   PeiCryptLib:CryptSha1.obj
+ 0001:000009c3       _Sha1Duplicate             00000c03 f   PeiCryptLib:CryptSha1.obj
+ 0001:000009e1       _Sha1Update                00000c21 f   PeiCryptLib:CryptSha1.obj
+ 0001:00000a05       _Sha1Final                 00000c45 f   PeiCryptLib:CryptSha1.obj
+ 0001:00000a1c       _Pkcs5HashPassword         00000c5c f   PeiCryptLib:CryptPkcs5Pbkdf2Null.obj
+ 0001:00000a32       _Sha384GetContextSize      00000c72 f   PeiCryptLib:CryptSha512.obj
+ 0001:00000a38       _Sha384Init                00000c78 f   PeiCryptLib:CryptSha512.obj
+ 0001:00000a48       _Sha384Duplicate           00000c88 f   PeiCryptLib:CryptSha512.obj
+ 0001:00000a69       _Sha384Update              00000ca9 f   PeiCryptLib:CryptSha512.obj
+ 0001:00000a8d       _Sha384Final               00000ccd f   PeiCryptLib:CryptSha512.obj
+ 0001:00000aa4       _Sha384HashAll             00000ce4 f   PeiCryptLib:CryptSha512.obj
+ 0001:00000b1f       _Sha256GetContextSize      00000d5f f   PeiCryptLib:CryptSha256.obj
+ 0001:00000b23       _Sha256Init                00000d63 f   PeiCryptLib:CryptSha256.obj
+ 0001:00000b33       _Sha256Duplicate           00000d73 f   PeiCryptLib:CryptSha256.obj
+ 0001:00000b51       _Sha256Update              00000d91 f   PeiCryptLib:CryptSha256.obj
+ 0001:00000b75       _Sha256Final               00000db5 f   PeiCryptLib:CryptSha256.obj
+ 0001:00000b8c       _Sha256HashAll             00000dcc f   PeiCryptLib:CryptSha256.obj
+ 0001:00000c3c       _UnitTestLogInit           00000e7c f   UnitTestLib:Log.obj
+ 0001:00000c82       _UnitTestLog               00000ec2 f   UnitTestLib:Log.obj
+ 0001:00000dd5       _GetPeiServicesTablePointer 00001015 f   PeiServicesTablePointerLibIdt:PeiServicesTablePointer.obj
+ 0001:00000e0a       _AllocatePool              0000104a f   PeiMemoryAllocationLib:MemoryAllocationLib.obj
+ 0001:00000e35       _AllocateZeroPool          00001075 f   PeiMemoryAllocationLib:MemoryAllocationLib.obj
+ 0001:00000e50       _CopyMem                   00001090 f   BaseMemoryLib:CopyMemWrapper.obj
+ 0001:00000eb1       _ZeroMem                   000010f1 f   BaseMemoryLib:ZeroMemWrapper.obj
+ 0001:00000f00       _SetMem                    00001140 f   BaseMemoryLib:SetMemWrapper.obj
+ 0001:00000f36       _InternalMemCopyMem        00001176 f   BaseMemoryLib:CopyMem.obj
+ 0001:0000107a       _InternalMemSetMem         000012ba f   BaseMemoryLib:SetMem.obj
+ 0001:000010e4       _AsciiSPrint               00001324 f   BasePrintLib:PrintLib.obj
+ 0001:00001102       _BasePrintLibFillBuffer    00001342 f   BasePrintLib:PrintLibInternal.obj
+ 0001:00001136       _BasePrintLibValueToString 00001376 f   BasePrintLib:PrintLibInternal.obj
+ 0001:00001199       _BasePrintLibSPrintMarker  000013d9 f   BasePrintLib:PrintLibInternal.obj
+ 0001:00001f6f       _BasePrintLibSPrint        000021af f   BasePrintLib:PrintLibInternal.obj
+ 0001:00001f8e       _SHA1_Update               000021ce f   OpensslLib:sha1dgst.obj
+ 0001:0000206d       _SHA1_Final                000022ad f   OpensslLib:sha1dgst.obj
+ 0001:0000219e       _SHA1_Init                 000023de f   OpensslLib:sha1dgst.obj
+ 0001:0000247c       _SHA384_Init               000026bc f   OpensslLib:sha512.obj
+ 0001:0000250b       _SHA512_Final              0000274b f   OpensslLib:sha512.obj
+ 0001:000027f4       _SHA512_Update             00002a34 f   OpensslLib:sha512.obj
+ 0001:0000302f       _SHA256_Init               0000326f f   OpensslLib:sha256.obj
+ 0001:0000307f       _SHA256                    000032bf f   OpensslLib:sha256.obj
+ 0001:000030f2       _SHA256_Update             00003332 f   OpensslLib:sha256.obj
+ 0001:000031cf       _SHA256_Final              0000340f f   OpensslLib:sha256.obj
+ 0001:00003609       _memset                    00003849 f   BaseIntrinsicLib:MemoryIntrinsics.obj
+ 0001:00003626       __aullshr                  00003866 f   BaseIntrinsicLib:MathRShiftU64.obj
+ 0002:00000000       _gEdkiiCryptoPpiGuid       000038a0     CryptoPei:AutoGen.obj
+ 0002:00000010       _gEfiPeiMemoryDiscoveredPpiGuid 000038b0     CryptoPei:AutoGen.obj
+ 0002:00000020       _mLogPrefixStrings         000038c0     UnitTestLib:Log.obj
+ 0002:00000050       ??_C@_0CG@ONMBJIAP@Detected?5expected?5ASSERT?3?5?$CFa?$CI?$CFd@ 000038f0     UnitTestDebugAssertLib:UnitTestDebugAssertLib.obj
+ 0002:00000078       ??_C@_0BM@LHGHHPMH@Detected?5unexpected?5ASSERT?$CI@ 00003918     UnitTestDebugAssertLib:UnitTestDebugAssertLib.obj
+ 0002:00000094       ??_C@_01PKGAHCOL@?$CJ@     00003934     UnitTestDebugAssertLib:UnitTestDebugAssertLib.obj
+ 0002:000000a0       ??_C@_0CL@PKIPKOCB@?$CB?$CI?$CI?$CIRETURN_STATUS?$CJ?$CIStatus?$CJ?$CJ?5?$DO?$DN?5@ 00003940     CryptoPei:AutoGen.obj
+ 0002:000000cc       __gPcd_FixedAtBuild_PcdControlFlowEnforcementPropertyMask 0000396c     CryptoPei:AutoGen.obj
+ 0002:000000d0       ??_C@_0CB@DMEJJJHA@?6ASSERT_EFI_ERROR?5?$CIStatus?5?$DN?5?$CFr?$CJ@ 00003970     CryptoPei:CryptoPei.obj
+ 0002:000000f4       ??_C@_0CJ@BBPCJOPA@D?3?2a?21?2s?2CryptoBinPkg?2Driver?2Cr@ 00003994     CryptoPei:CryptoPei.obj
+ 0002:00000120       ??_C@_0CP@EOKODMHD@CryptoPeiEntry?3?5Install?5Pre?9Mem@ 000039c0     CryptoPei:CryptoPei.obj
+ 0002:00000150       ??_C@_0DD@BGNEGINL@CryptoPeiEntry?3?5ReInstall?5Post?9@ 000039f0     CryptoPei:CryptoPei.obj
+ 0002:00000184       ??_C@_0DB@BNBAFDGH@CryptoPeiEntry?3?5Install?5Post?9Me@ 00003a24     CryptoPei:CryptoPei.obj
+ 0002:000001b8       _mEdkiiCryptoPpiList       00003a58     CryptoPei:CryptoPei.obj
+ 0002:000001c8       _mEdkiiCrypto              00003a68     CryptoPei:Crypto.obj
+ 0002:00000500       ??_C@_0CC@GFNLNIOC@?$CI?$CIUINTN?$CJString?5?$CG?50x00000001?$CJ?5?$DN?$DN@ 00003da0     BaseLib:SafeString.obj
+ 0002:00000524       ??_C@_0DJ@GKFDLOPE@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 00003dc4     BaseLib:SafeString.obj
+ 0002:00000560       ??_C@_0BO@ECNIOIHG@?$CIDestination?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ?$CJ@ 00003e00     BaseLib:SafeString.obj
+ 0002:00000580       ??_C@_0EA@PDPDJJNN@?$CFa?$CI?$CFd?$CJ?5?$CFa?3?5SAFE_STRING_CONSTRAI@ 00003e20     BaseLib:SafeString.obj
+ 0002:000005c0       ??_C@_0BJ@EAEEJIP@?$CISource?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ?$CJ@ 00003e60     BaseLib:SafeString.obj
+ 0002:000005dc       ??_C@_0BG@EEGIIOKH@?$CIDestMax?5?$DO?5SourceLen?$CJ@ 00003e7c     BaseLib:SafeString.obj
+ 0002:000005f4       ??_C@_0P@BHOOOJPD@?$CICopyLen?5?$CB?$DN?50?$CJ@ 00003e94     BaseLib:SafeString.obj
+ 0002:00000604       ??_C@_0BG@BPGICNPK@?$CICopyLen?5?$DO?5SourceLen?$CJ@ 00003ea4     BaseLib:SafeString.obj
+ 0002:00000620       ??_C@_0BJ@CNKJJNE@?$CIBuffer?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ?$CJ@ 00003ec0     BaseLib:SafeString.obj
+ 0002:0000063c       ??_C@_0N@OMPODJLB@AsciiStrCpyS@ 00003edc     BaseLib:SafeString.obj
+ 0002:00000650       ??_C@_0FL@CDANCHFO@InternalSafeStringNoAsciiStrOve@ 00003ef0     BaseLib:SafeString.obj
+ 0002:000006ac       ??_C@_0O@DIHNCLLG@AsciiStrnCpyS@ 00003f4c     BaseLib:SafeString.obj
+ 0002:000006bc       ??_C@_0N@MIDJKBI@AsciiStrCatS@ 00003f5c     BaseLib:SafeString.obj
+ 0002:000006cc       ??_C@_0O@NIAAIIBP@AsciiStrnCatS@ 00003f6c     BaseLib:SafeString.obj
+ 0002:000006e0       ??_C@_0BH@MAAHKCPC@String?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ@ 00003f80     BaseLib:String.obj
+ 0002:000006f8       ??_C@_0DF@LELAGFBP@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 00003f98     BaseLib:String.obj
+ 0002:00000730       ??_C@_0DI@MDIKFADO@Length?5?$DM?5_gPcd_FixedAtBuild_Pcd@ 00003fd0     BaseLib:String.obj
+ 0002:00000768       ??_C@_0N@KGHEHMDL@Divisor?5?$CB?$DN?50@ 00004008     BaseLib:DivU64x32.obj
+ 0002:00000780       ??_C@_0BL@CPGKAMND@JumpBuffer?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ@ 00004020     BaseLib:SetJump.obj
+ 0002:0000079c       ??_C@_0DG@DANMHFLL@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 0000403c     BaseLib:SetJump.obj
+ 0002:000007e0       ??_C@_0CD@HOMHJBIN@?$CI?$CIUINTN?$CJJumpBuffer?5?$CG?5?$CI4?5?9?51?$CJ?$CJ?5?$DN@ 00004080     BaseLib:SetJump.obj
+ 0002:00000810       ??_C@_0BH@LKMBFCBF@Format?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ@ 000040b0     PeiDxeDebugLibReportStatusCode:DebugLib.obj
+ 0002:00000828       ??_C@_0FE@EHJBEMAL@D?3?2a?21?2s?2MU_BASECORE?2MdeModuleP@ 000040c8     PeiDxeDebugLibReportStatusCode:DebugLib.obj
+ 0002:00000880       ??_C@_0CP@EFCGCEBK@?$CICHAR8?5?$CK?$CJBaseListMarkerPointer?5@ 00004120     PeiDxeDebugLibReportStatusCode:DebugLib.obj
+ 0002:000008b0       ??_C@_0BH@IACGKAP@Buffer?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ@ 00004150     PeiDxeDebugLibReportStatusCode:DebugLib.obj
+ 0002:000008d0       ??_C@_0BC@FEDIJHFF@?$CI?$CIBOOLEAN?$CJ?$CI0?$DN?$DN1?$CJ?$CJ@ 00004170     PeiCryptLib:CryptPkcs5Pbkdf2Null.obj
+ 0002:000008e8       ??_C@_0ED@NKNMLGIO@D?3?2a?21?2s?2OpensslPkg?2Library?2Bas@ 00004188     PeiCryptLib:CryptPkcs5Pbkdf2Null.obj
+ 0002:0000092c       ??_C@_0P@ICNMMABI@?$FLERROR?$FN?5?5?5?5?5?5?5@ 000041cc     UnitTestLib:Log.obj
+ 0002:0000093c       ??_C@_0P@NANBDBOP@?$FLWARNING?$FN?5?5?5?5?5@ 000041dc     UnitTestLib:Log.obj
+ 0002:0000094c       ??_C@_0P@HJGNOHJI@?$FLINFO?$FN?5?5?5?5?5?5?5?5@ 000041ec     UnitTestLib:Log.obj
+ 0002:0000095c       ??_C@_0P@JFMJPKNE@?$FLVERBOSE?$FN?5?5?5?5?5@ 000041fc     UnitTestLib:Log.obj
+ 0002:0000096c       ??_C@_0CM@GGLMMGBE@Failed?5to?5allocate?5space?5for?5un@ 0000420c     UnitTestLib:Log.obj
+ 0002:000009a0       ??_C@_0BO@IMICGOPC@UnitTest?9?$DOLog?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ@ 00004240     UnitTestLib:Log.obj
+ 0002:000009c0       ??_C@_0EE@OPKJNPLL@D?3?2a?21?2s?2MU_BASECORE?2UnitTestFr@ 00004260     UnitTestLib:Log.obj
+ 0002:00000a04       ??_C@_0DC@INKDBFCC@Failed?5to?5add?5unit?5test?5log?5str@ 000042a4     UnitTestLib:Log.obj
+ 0002:00000a38       ??_C@_0BA@GMHCEPGH@UnitTestLogInit@ 000042d8     UnitTestLib:Log.obj
+ 0002:00000a48       ??_C@_0CH@KLGHIGPE@?$CFa?5called?5with?5invalid?5Test?5par@ 000042e8     UnitTestLib:Log.obj
+ 0002:00000a70       ??_C@_0CH@BGLGPLNK@Failed?5to?5allocate?5memory?5for?5t@ 00004310     UnitTestLib:Log.obj
+ 0002:00000a98       ??_C@_0M@JDBOCFDH@UnitTestLog@ 00004338     UnitTestLib:Log.obj
+ 0002:00000aa4       ??_C@_0CG@NAIHJAPF@?$CFa?5?9?5FrameworkHandle?5not?5initia@ 00004344     UnitTestLib:Log.obj
+ 0002:00000acc       ??_C@_04PBAGOGBN@?$CFa?$CFa@ 0000436c     UnitTestLib:Log.obj
+ 0002:00000ad4       ??_C@_0BD@OIJEFDGH@UnitTestLogFailure@ 00004374     UnitTestLib:Assert.obj
+ 0002:00000ae8       ??_C@_0DD@CGICDLGI@?$FLASSERT?5FAIL?$FN?5?$CFa?3?$CFd?3?5Expression@ 00004388     UnitTestLib:Assert.obj
+ 0002:00000b1c       ??_C@_0CF@CBGCCNEB@?$CFa?3?$CFd?3?5Expression?5?$CI?$CFa?$CJ?5is?5not?5T@ 000043bc     UnitTestLib:Assert.obj
+ 0002:00000b50       ??_C@_0BM@DAJCEFAH@PeiServices?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ@ 000043f0     PeiServicesTablePointerLibIdt:PeiServicesTablePointer.obj
+ 0002:00000b70       ??_C@_0FM@FAMAHJGM@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 00004410     PeiServicesTablePointerLibIdt:PeiServicesTablePointer.obj
+ 0002:00000bd0       ??_C@_0CL@OBMFBPED@Length?5?$DM?$DN?5?$CI0xFFFFFFFF?5?9?5?$CIUINTN?$CJ@ 00004470     BaseMemoryLib:MemLibGuid.obj
+ 0002:00000c00       ??_C@_0DI@PHOMHDKH@?$CILength?5?9?51?$CJ?5?$DM?$DN?5?$CI0xFFFFFFFF?5?9?5?$CI@ 000044a0     BaseMemoryLib:CopyMemWrapper.obj
+ 0002:00000c38       ??_C@_0ED@FPLGJBMO@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 000044d8     BaseMemoryLib:CopyMemWrapper.obj
+ 0002:00000c80       ??_C@_0DD@DCDOHCDJ@?$CILength?5?9?51?$CJ?5?$DM?$DN?5?$CI0xFFFFFFFF?5?9?5?$CI@ 00004520     BaseMemoryLib:CopyMemWrapper.obj
+ 0002:00000cb8       ??_C@_0ED@OLBEPAAJ@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 00004558     BaseMemoryLib:ZeroMemWrapper.obj
+ 0002:00000d00       ??_C@_0CN@BPIPMCPJ@?$CILength?5?9?51?$CJ?5?$DM?$DN?5?$CI0xFFFFFFFF?5?9?5?$CI@ 000045a0     BaseMemoryLib:SetMemWrapper.obj
+ 0002:00000d30       ??_C@_0EC@FNINBEFF@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 000045d0     BaseMemoryLib:SetMemWrapper.obj
+ 0002:00000d74       ??_C@_0DI@KDGBELJD@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 00004614     BaseLib:Unaligned.obj
+ 0002:00000db0       ??_C@_0EE@GCFLMLCI@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 00004650     BasePrintLib:PrintLibInternal.obj
+ 0002:00000e00       ??_C@_0EB@HDGIDCIO@?$CIBufferSize?5?$DM?$DN?5?$CI_gPcd_FixedAtBu@ 000046a0     BasePrintLib:PrintLibInternal.obj
+ 0002:00000e50       ??_C@_0BJ@PPAKKDJG@?$CIFormat?5?$CB?$DN?5?$CI?$CIvoid?5?$CK?$CJ?50?$CJ?$CJ@ 000046f0     BasePrintLib:PrintLibInternal.obj
+ 0002:00000e70       ??_C@_0ED@LPDDCECB@?$CIBufferSize?5?$DM?$DN?5?$CI_gPcd_FixedAtBu@ 00004710     BasePrintLib:PrintLibInternal.obj
+ 0002:00000ec0       ??_C@_0IM@BFJJFLGB@?$CIStrnLenS?5?$CI?$CICHAR16?5?$CK?$CJFormat?0?5?$CI_@ 00004760     BasePrintLib:PrintLibInternal.obj
+ 0002:00000f50       ??_C@_0ID@PLGJGION@?$CIAsciiStrnLenS?5?$CIFormat?0?5?$CI_gPcd_@ 000047f0     BasePrintLib:PrintLibInternal.obj
+ 0002:00000fd4       ??_C@_0O@MLOLIMFM@?$DMnull?5string?$DO@ 00004874     BasePrintLib:PrintLibInternal.obj
+ 0002:00000fe4       ??_C@_0M@BJJDNPHK@?$DMnull?5guid?$DO@ 00004884     BasePrintLib:PrintLibInternal.obj
+ 0002:00000ff0       ??_C@_0DB@PMLHLBMO@?$CF08x?9?$CF04x?9?$CF04x?9?$CF02x?$CF02x?9?$CF02x?$CF02@ 00004890     BasePrintLib:PrintLibInternal.obj
+ 0002:00001024       ??_C@_0M@LHGBCIKM@?$DMnull?5time?$DO@ 000048c4     BasePrintLib:PrintLibInternal.obj
+ 0002:00001030       ??_C@_0BK@FCPKCIDD@?$CF02d?1?$CF02d?1?$CF04d?5?5?$CF02d?3?$CF02d@ 000048d0     BasePrintLib:PrintLibInternal.obj
+ 0002:0000104c       ??_C@_04JIMNDDED@?$CF08X@  000048ec     BasePrintLib:PrintLibInternal.obj
+ 0002:00001054       ??_C@_02PCIJFNDE@?$AN?6@   000048f4     BasePrintLib:PrintLibInternal.obj
+ 0002:00001058       ??_C@_01LIIJDEN@?$AN@      000048f8     BasePrintLib:PrintLibInternal.obj
+ 0002:00001060       _mWarningString            00004900     BasePrintLib:PrintLibInternal.obj
+ 0002:00001128       _mErrorString              000049c8     BasePrintLib:PrintLibInternal.obj
+ 0002:00001410       _mHexStr                   00004cb0     BasePrintLib:PrintLibInternal.obj
+ 0002:000017a0       ??_C@_0EB@GCCHHBBF@D?3?2a?21?2s?2MU_BASECORE?2MdePkg?2Lib@ 00005040     BaseLib:DivU64x32Remainder.obj
+ 0002:00001840       _gUnitTestExpectAssertFailureJumpBuffer 000050e0     UnitTestDebugAssertLib:UnitTestDebugAssertLib.obj
+ 0002:000018a0       ___security_cookie         00005140     StackCheckLibNull:StackCheckLibNullMsvc.obj
+ 0002:000018c0       _gUnitTestJumpBuffer       00005160     <common>
+ 0002:000018dc       ___volatile_metadata       0000517c     <linker-defined>
+
+ entry point at        0001:0000009a
+
+ Static symbols
+
+ 0001:00000028       CetDone                    00000268     BaseLib:LongJump.obj
+ 0001:00000085       CetDone                    000002c5     BaseLib:SetJump.obj
+ 0001:00000bb6       _AddStringToUnitTestLog    00000df6 f   UnitTestLib:Log.obj
+ 0001:00000d4c       _UnitTestLogFailure        00000f8c f   UnitTestLib:Assert.obj
+ 0001:000021d2       _sha1_block_data_order     00002412 f   OpensslLib:sha1dgst.obj
+ 0001:000028c7       _sha512_block_data_order   00002b07 f   OpensslLib:sha512.obj
+ 0001:00003304       _sha256_block_data_order   00003544 f   OpensslLib:sha256.obj
+ 0002:00000040       _memset_func               000038e0     OpensslLib:mem_clr.obj
+ 0002:00001420       _K512                      00004cc0     OpensslLib:sha512.obj
+ 0002:000016a0       _K256                      00004f40     OpensslLib:sha256.obj
+ 0002:00001844       _mFrameworkHandle          000050e4     UnitTestLib:RunTests.obj
+ 0002:00001850       ?m@?1??SHA384@@9@9         000050f0     OpensslLib:sha512.obj
+ 0002:00001880       ?m@?1??SHA256@@9@9         00005120     OpensslLib:sha256.obj
